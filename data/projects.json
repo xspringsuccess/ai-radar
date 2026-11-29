@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-28",
+  "updatedAt": "2026-11-29",
   "projects": [
     {
       "name": "minimind",
@@ -10,8 +10,8 @@
         "artificial intelligence",
         "large language model"
       ],
-      "stars": 72354,
-      "growth": 4497
+      "stars": 72682,
+      "growth": 4393
     },
     {
       "name": "claude-mem",
@@ -23,8 +23,8 @@
         "ai agents",
         "ai memory"
       ],
-      "stars": 120286,
-      "growth": 1567
+      "stars": 120518,
+      "growth": 1611
     },
     {
       "name": "strix",
@@ -36,8 +36,8 @@
         "ai hacking",
         "ai penetration testing"
       ],
-      "stars": 78067,
-      "growth": 1213
+      "stars": 78196,
+      "growth": 1241
     },
     {
       "name": "prompts.chat",
@@ -49,8 +49,8 @@
         "artificial intelligence",
         "awesome list"
       ],
-      "stars": 178734,
-      "growth": 631
+      "stars": 178825,
+      "growth": 603
     },
     {
       "name": "OpenHands",
@@ -62,21 +62,8 @@
         "artificial intelligence",
         "chatgpt"
       ],
-      "stars": 94483,
-      "growth": 545
-    },
-    {
-      "name": "Deep-Live-Cam",
-      "url": "https://github.com/hacksider/Deep-Live-Cam",
-      "category": "生成式媒体",
-      "description": "real time face swap and one-click video deepfake with only a single image",
-      "tags": [
-        "ai",
-        "ai deep fake",
-        "ai face"
-      ],
-      "stars": 98980,
-      "growth": 467
+      "stars": 94530,
+      "growth": 540
     },
     {
       "name": "LLMs-from-scratch",
@@ -88,8 +75,21 @@
         "artificial intelligence",
         "attention mechanism"
       ],
-      "stars": 109175,
-      "growth": 442
+      "stars": 109239,
+      "growth": 445
+    },
+    {
+      "name": "Deep-Live-Cam",
+      "url": "https://github.com/hacksider/Deep-Live-Cam",
+      "category": "生成式媒体",
+      "description": "real time face swap and one-click video deepfake with only a single image",
+      "tags": [
+        "ai",
+        "ai deep fake",
+        "ai face"
+      ],
+      "stars": 99006,
+      "growth": 415
     },
     {
       "name": "TokenEconomizer",
@@ -101,8 +101,8 @@
         "agentic coding",
         "ai coding"
       ],
-      "stars": 8182,
-      "growth": 325
+      "stars": 8223,
+      "growth": 295
     },
     {
       "name": "AI-For-Beginners",
@@ -114,8 +114,8 @@
         "artificial intelligence",
         "cnn"
       ],
-      "stars": 71321,
-      "growth": 257
+      "stars": 71356,
+      "growth": 210
     },
     {
       "name": "Hands-On-Large-Language-Models",
@@ -127,8 +127,8 @@
         "book",
         "large language models"
       ],
-      "stars": 30429,
-      "growth": 199
+      "stars": 30438,
+      "growth": 201
     },
     {
       "name": "ai-guide",
@@ -140,21 +140,8 @@
         "ai agent",
         "artificial intelligence"
       ],
-      "stars": 22461,
-      "growth": 191
-    },
-    {
-      "name": "machine-learning-for-trading",
-      "url": "https://github.com/stefan-jansen/machine-learning-for-trading",
-      "category": "开发框架",
-      "description": "Code for Machine Learning for Trading, 3rd edition — from data sourcing t…",
-      "tags": [
-        "algorithmic trading",
-        "artificial intelligence",
-        "backtesting"
-      ],
-      "stars": 22107,
-      "growth": 182
+      "stars": 22470,
+      "growth": 181
     },
     {
       "name": "semantica",
@@ -166,8 +153,21 @@
         "ai",
         "ai governance"
       ],
-      "stars": 14875,
-      "growth": 180
+      "stars": 14889,
+      "growth": 176
+    },
+    {
+      "name": "machine-learning-for-trading",
+      "url": "https://github.com/stefan-jansen/machine-learning-for-trading",
+      "category": "开发框架",
+      "description": "Code for Machine Learning for Trading, 3rd edition — from data sourcing t…",
+      "tags": [
+        "algorithmic trading",
+        "artificial intelligence",
+        "backtesting"
+      ],
+      "stars": 22111,
+      "growth": 173
     },
     {
       "name": "hexstrike-ai",
@@ -179,8 +179,8 @@
         "ai",
         "ai agents"
       ],
-      "stars": 13970,
-      "growth": 174
+      "stars": 13985,
+      "growth": 173
     },
     {
       "name": "nautilus_trader",
@@ -192,8 +192,8 @@
         "artificial intelligence",
         "crypto trading"
       ],
-      "stars": 31874,
-      "growth": 157
+      "stars": 31894,
+      "growth": 160
     },
     {
       "name": "ai",
@@ -205,21 +205,8 @@
         "artificial intelligence",
         "gemini"
       ],
-      "stars": 28258,
-      "growth": 141
-    },
-    {
-      "name": "h4cker",
-      "url": "https://github.com/The-Art-of-Hacking/h4cker",
-      "category": "AI 工具",
-      "description": "This repository is maintained by Omar Santos (@santosomar) and includes t…",
-      "tags": [
-        "ai",
-        "ai security",
-        "artificial intelligence"
-      ],
-      "stars": 30414,
-      "growth": 131
+      "stars": 28275,
+      "growth": 154
     },
     {
       "name": "dyad",
@@ -231,8 +218,8 @@
         "anthropic",
         "artificial intelligence"
       ],
-      "stars": 22471,
-      "growth": 130
+      "stars": 22481,
+      "growth": 131
     },
     {
       "name": "repomix",
@@ -244,8 +231,21 @@
         "anthropic",
         "artificial intelligence"
       ],
-      "stars": 29485,
-      "growth": 127
+      "stars": 29498,
+      "growth": 125
+    },
+    {
+      "name": "h4cker",
+      "url": "https://github.com/The-Art-of-Hacking/h4cker",
+      "category": "AI 工具",
+      "description": "This repository is maintained by Omar Santos (@santosomar) and includes t…",
+      "tags": [
+        "ai",
+        "ai security",
+        "artificial intelligence"
+      ],
+      "stars": 30422,
+      "growth": 120
     },
     {
       "name": "L1B3RT4S",
@@ -257,8 +257,8 @@
         "adversarial attacks",
         "ai"
       ],
-      "stars": 23565,
-      "growth": 123
+      "stars": 23570,
+      "growth": 116
     },
     {
       "name": "marimo",
@@ -270,21 +270,8 @@
         "dag",
         "data science"
       ],
-      "stars": 23781,
-      "growth": 120
-    },
-    {
-      "name": "AutoGPT",
-      "url": "https://github.com/Significant-Gravitas/AutoGPT",
-      "category": "生成式媒体",
-      "description": "AutoGPT is the vision of accessible AI for everyone, to use and to build …",
-      "tags": [
-        "agentic ai",
-        "agents",
-        "ai"
-      ],
-      "stars": 188216,
-      "growth": 94
+      "stars": 23796,
+      "growth": 114
     },
     {
       "name": "500-AI-Machine-learning-Deep-learning-Computer-vision-NLP-Projects-with-code",
@@ -296,8 +283,21 @@
         "artificial intelligence projects",
         "awesome"
       ],
-      "stars": 37921,
-      "growth": 89
+      "stars": 37937,
+      "growth": 94
+    },
+    {
+      "name": "awesome-ai-agents",
+      "url": "https://github.com/e2b-dev/awesome-ai-agents",
+      "category": "开发框架",
+      "description": "A list of AI autonomous agents",
+      "tags": [
+        "agent",
+        "ai",
+        "artificial intelligence"
+      ],
+      "stars": 31111,
+      "growth": 90
     },
     {
       "name": "rig",
@@ -309,8 +309,8 @@
         "ai",
         "artificial intelligence"
       ],
-      "stars": 9296,
-      "growth": 89
+      "stars": 9308,
+      "growth": 90
     }
   ]
 }
