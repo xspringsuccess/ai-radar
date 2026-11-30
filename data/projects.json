@@ -1,6 +1,19 @@
 {
-  "updatedAt": "2026-11-29",
+  "updatedAt": "2026-11-30",
   "projects": [
+    {
+      "name": "last30days-skill",
+      "url": "https://github.com/mvanhorn/last30days-skill",
+      "category": "开发框架",
+      "description": "AI agent skill that researches any topic across Reddit, X, YouTube, HN, P…",
+      "tags": [
+        "agent skills",
+        "artificial intelligence",
+        "automation"
+      ],
+      "stars": 77811,
+      "growth": 4780
+    },
     {
       "name": "minimind",
       "url": "https://github.com/jingyaogong/minimind",
@@ -10,8 +23,8 @@
         "artificial intelligence",
         "large language model"
       ],
-      "stars": 72682,
-      "growth": 4393
+      "stars": 73349,
+      "growth": 4247
     },
     {
       "name": "claude-mem",
@@ -23,8 +36,8 @@
         "ai agents",
         "ai memory"
       ],
-      "stars": 120518,
-      "growth": 1611
+      "stars": 120741,
+      "growth": 1578
     },
     {
       "name": "strix",
@@ -36,8 +49,8 @@
         "ai hacking",
         "ai penetration testing"
       ],
-      "stars": 78196,
-      "growth": 1241
+      "stars": 78332,
+      "growth": 1181
     },
     {
       "name": "prompts.chat",
@@ -49,8 +62,8 @@
         "artificial intelligence",
         "awesome list"
       ],
-      "stars": 178825,
-      "growth": 603
+      "stars": 178915,
+      "growth": 613
     },
     {
       "name": "OpenHands",
@@ -62,8 +75,8 @@
         "artificial intelligence",
         "chatgpt"
       ],
-      "stars": 94530,
-      "growth": 540
+      "stars": 94597,
+      "growth": 476
     },
     {
       "name": "LLMs-from-scratch",
@@ -75,8 +88,8 @@
         "artificial intelligence",
         "attention mechanism"
       ],
-      "stars": 109239,
-      "growth": 445
+      "stars": 109327,
+      "growth": 444
     },
     {
       "name": "Deep-Live-Cam",
@@ -88,8 +101,8 @@
         "ai deep fake",
         "ai face"
       ],
-      "stars": 99006,
-      "growth": 415
+      "stars": 99031,
+      "growth": 276
     },
     {
       "name": "TokenEconomizer",
@@ -101,8 +114,8 @@
         "agentic coding",
         "ai coding"
       ],
-      "stars": 8223,
-      "growth": 295
+      "stars": 8254,
+      "growth": 267
     },
     {
       "name": "AI-For-Beginners",
@@ -114,21 +127,8 @@
         "artificial intelligence",
         "cnn"
       ],
-      "stars": 71356,
-      "growth": 210
-    },
-    {
-      "name": "Hands-On-Large-Language-Models",
-      "url": "https://github.com/HandsOnLLM/Hands-On-Large-Language-Models",
-      "category": "AI 工具",
-      "description": "Official code repo for the O'Reilly Book - \"Hands-On Large Language Model…",
-      "tags": [
-        "artificial intelligence",
-        "book",
-        "large language models"
-      ],
-      "stars": 30438,
-      "growth": 201
+      "stars": 71410,
+      "growth": 225
     },
     {
       "name": "ai-guide",
@@ -140,47 +140,8 @@
         "ai agent",
         "artificial intelligence"
       ],
-      "stars": 22470,
-      "growth": 181
-    },
-    {
-      "name": "semantica",
-      "url": "https://github.com/semantica-agi/semantica",
-      "category": "开发框架",
-      "description": "Graph-Native Semantic Layer for Trustworthy Enterprise AI",
-      "tags": [
-        "agent memory",
-        "ai",
-        "ai governance"
-      ],
-      "stars": 14889,
-      "growth": 176
-    },
-    {
-      "name": "machine-learning-for-trading",
-      "url": "https://github.com/stefan-jansen/machine-learning-for-trading",
-      "category": "开发框架",
-      "description": "Code for Machine Learning for Trading, 3rd edition — from data sourcing t…",
-      "tags": [
-        "algorithmic trading",
-        "artificial intelligence",
-        "backtesting"
-      ],
-      "stars": 22111,
-      "growth": 173
-    },
-    {
-      "name": "hexstrike-ai",
-      "url": "https://github.com/0x4m4/hexstrike-ai",
-      "category": "开发框架",
-      "description": "HexStrike AI MCP Agents is an advanced MCP server that lets AI agents (Cl…",
-      "tags": [
-        "0x4m4",
-        "ai",
-        "ai agents"
-      ],
-      "stars": 13985,
-      "growth": 173
+      "stars": 22512,
+      "growth": 189
     },
     {
       "name": "nautilus_trader",
@@ -192,8 +153,47 @@
         "artificial intelligence",
         "crypto trading"
       ],
-      "stars": 31894,
-      "growth": 160
+      "stars": 31930,
+      "growth": 176
+    },
+    {
+      "name": "hexstrike-ai",
+      "url": "https://github.com/0x4m4/hexstrike-ai",
+      "category": "开发框架",
+      "description": "HexStrike AI MCP Agents is an advanced MCP server that lets AI agents (Cl…",
+      "tags": [
+        "0x4m4",
+        "ai",
+        "ai agents"
+      ],
+      "stars": 14007,
+      "growth": 173
+    },
+    {
+      "name": "semantica",
+      "url": "https://github.com/semantica-agi/semantica",
+      "category": "开发框架",
+      "description": "Graph-Native Semantic Layer for Trustworthy Enterprise AI",
+      "tags": [
+        "agent memory",
+        "ai",
+        "ai governance"
+      ],
+      "stars": 14907,
+      "growth": 167
+    },
+    {
+      "name": "Hands-On-Large-Language-Models",
+      "url": "https://github.com/HandsOnLLM/Hands-On-Large-Language-Models",
+      "category": "AI 工具",
+      "description": "Official code repo for the O'Reilly Book - \"Hands-On Large Language Model…",
+      "tags": [
+        "artificial intelligence",
+        "book",
+        "large language models"
+      ],
+      "stars": 30511,
+      "growth": 164
     },
     {
       "name": "ai",
@@ -205,21 +205,21 @@
         "artificial intelligence",
         "gemini"
       ],
-      "stars": 28275,
+      "stars": 28289,
       "growth": 154
     },
     {
-      "name": "dyad",
-      "url": "https://github.com/dyad-sh/dyad",
-      "category": "模型运行",
-      "description": "Local, open-source AI app builder for power users ✨ v0 / Lovable / Replit…",
+      "name": "machine-learning-for-trading",
+      "url": "https://github.com/stefan-jansen/machine-learning-for-trading",
+      "category": "开发框架",
+      "description": "Code for Machine Learning for Trading, 3rd edition — from data sourcing t…",
       "tags": [
-        "ai app builder",
-        "anthropic",
-        "artificial intelligence"
+        "algorithmic trading",
+        "artificial intelligence",
+        "backtesting"
       ],
-      "stars": 22481,
-      "growth": 131
+      "stars": 22125,
+      "growth": 139
     },
     {
       "name": "repomix",
@@ -231,21 +231,8 @@
         "anthropic",
         "artificial intelligence"
       ],
-      "stars": 29498,
-      "growth": 125
-    },
-    {
-      "name": "h4cker",
-      "url": "https://github.com/The-Art-of-Hacking/h4cker",
-      "category": "AI 工具",
-      "description": "This repository is maintained by Omar Santos (@santosomar) and includes t…",
-      "tags": [
-        "ai",
-        "ai security",
-        "artificial intelligence"
-      ],
-      "stars": 30422,
-      "growth": 120
+      "stars": 29522,
+      "growth": 128
     },
     {
       "name": "L1B3RT4S",
@@ -257,8 +244,21 @@
         "adversarial attacks",
         "ai"
       ],
-      "stars": 23570,
-      "growth": 116
+      "stars": 23585,
+      "growth": 105
+    },
+    {
+      "name": "h4cker",
+      "url": "https://github.com/The-Art-of-Hacking/h4cker",
+      "category": "AI 工具",
+      "description": "This repository is maintained by Omar Santos (@santosomar) and includes t…",
+      "tags": [
+        "ai",
+        "ai security",
+        "artificial intelligence"
+      ],
+      "stars": 30441,
+      "growth": 102
     },
     {
       "name": "marimo",
@@ -270,8 +270,21 @@
         "dag",
         "data science"
       ],
-      "stars": 23796,
-      "growth": 114
+      "stars": 23806,
+      "growth": 101
+    },
+    {
+      "name": "dyad",
+      "url": "https://github.com/dyad-sh/dyad",
+      "category": "模型运行",
+      "description": "Local, open-source AI app builder for power users ✨ v0 / Lovable / Replit…",
+      "tags": [
+        "ai app builder",
+        "anthropic",
+        "artificial intelligence"
+      ],
+      "stars": 22489,
+      "growth": 95
     },
     {
       "name": "500-AI-Machine-learning-Deep-learning-Computer-vision-NLP-Projects-with-code",
@@ -283,8 +296,8 @@
         "artificial intelligence projects",
         "awesome"
       ],
-      "stars": 37937,
-      "growth": 94
+      "stars": 37949,
+      "growth": 91
     },
     {
       "name": "awesome-ai-agents",
@@ -296,21 +309,8 @@
         "ai",
         "artificial intelligence"
       ],
-      "stars": 31111,
-      "growth": 90
-    },
-    {
-      "name": "rig",
-      "url": "https://github.com/0xPlaygrounds/rig",
-      "category": "开发框架",
-      "description": "⚙️🦀 Build modular and scalable LLM Applications in Rust",
-      "tags": [
-        "agent",
-        "ai",
-        "artificial intelligence"
-      ],
-      "stars": 9308,
-      "growth": 90
+      "stars": 31122,
+      "growth": 87
     }
   ]
 }
