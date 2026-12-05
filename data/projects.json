@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-04",
+  "updatedAt": "2026-12-05",
   "projects": [
     {
       "name": "last30days-skill",
@@ -11,8 +11,8 @@
         "artificial intelligence",
         "automation"
       ],
-      "stars": 80266,
-      "growth": 4235
+      "stars": 80824,
+      "growth": 4308
     },
     {
       "name": "minimind",
@@ -23,8 +23,8 @@
         "artificial intelligence",
         "large language model"
       ],
-      "stars": 75311,
-      "growth": 3340
+      "stars": 75620,
+      "growth": 3266
     },
     {
       "name": "claude-mem",
@@ -36,8 +36,8 @@
         "ai agents",
         "ai memory"
       ],
-      "stars": 121619,
-      "growth": 1539
+      "stars": 121801,
+      "growth": 1515
     },
     {
       "name": "strix",
@@ -49,8 +49,8 @@
         "ai hacking",
         "ai penetration testing"
       ],
-      "stars": 78954,
-      "growth": 1080
+      "stars": 79172,
+      "growth": 1105
     },
     {
       "name": "prompts.chat",
@@ -62,21 +62,8 @@
         "artificial intelligence",
         "awesome list"
       ],
-      "stars": 179208,
-      "growth": 565
-    },
-    {
-      "name": "LLMs-from-scratch",
-      "url": "https://github.com/rasbt/LLMs-from-scratch",
-      "category": "AI 应用",
-      "description": "Implement a ChatGPT-like LLM in PyTorch from scratch, step by step",
-      "tags": [
-        "ai",
-        "artificial intelligence",
-        "attention mechanism"
-      ],
-      "stars": 109516,
-      "growth": 401
+      "stars": 179293,
+      "growth": 559
     },
     {
       "name": "OpenHands",
@@ -88,8 +75,21 @@
         "artificial intelligence",
         "chatgpt"
       ],
-      "stars": 94835,
-      "growth": 395
+      "stars": 94919,
+      "growth": 436
+    },
+    {
+      "name": "LLMs-from-scratch",
+      "url": "https://github.com/rasbt/LLMs-from-scratch",
+      "category": "AI 应用",
+      "description": "Implement a ChatGPT-like LLM in PyTorch from scratch, step by step",
+      "tags": [
+        "ai",
+        "artificial intelligence",
+        "attention mechanism"
+      ],
+      "stars": 109573,
+      "growth": 398
     },
     {
       "name": "Deep-Live-Cam",
@@ -101,8 +101,8 @@
         "ai deep fake",
         "ai face"
       ],
-      "stars": 99268,
-      "growth": 300
+      "stars": 99299,
+      "growth": 319
     },
     {
       "name": "AI-For-Beginners",
@@ -114,8 +114,8 @@
         "artificial intelligence",
         "cnn"
       ],
-      "stars": 71544,
-      "growth": 251
+      "stars": 71566,
+      "growth": 245
     },
     {
       "name": "ai-guide",
@@ -127,21 +127,8 @@
         "ai agent",
         "artificial intelligence"
       ],
-      "stars": 22642,
-      "growth": 206
-    },
-    {
-      "name": "hexstrike-ai",
-      "url": "https://github.com/0x4m4/hexstrike-ai",
-      "category": "开发框架",
-      "description": "HexStrike AI MCP Agents is an advanced MCP server that lets AI agents (Cl…",
-      "tags": [
-        "0x4m4",
-        "ai",
-        "ai agents"
-      ],
-      "stars": 14143,
-      "growth": 191
+      "stars": 22672,
+      "growth": 211
     },
     {
       "name": "TokenEconomizer",
@@ -153,8 +140,8 @@
         "agentic coding",
         "ai coding"
       ],
-      "stars": 8345,
-      "growth": 191
+      "stars": 8384,
+      "growth": 202
     },
     {
       "name": "nautilus_trader",
@@ -166,34 +153,21 @@
         "artificial intelligence",
         "crypto trading"
       ],
-      "stars": 32026,
-      "growth": 173
+      "stars": 32067,
+      "growth": 193
     },
     {
-      "name": "L1B3RT4S",
-      "url": "https://github.com/elder-plinius/L1B3RT4S",
-      "category": "AI 工具",
-      "description": "TOTALLY HARMLESS LIBERATION PROMPTS FOR GOOD LIL AI'S! <NEW_PARADIGM> [DI…",
-      "tags": [
-        "1337",
-        "adversarial attacks",
-        "ai"
-      ],
-      "stars": 23692,
-      "growth": 140
-    },
-    {
-      "name": "machine-learning-for-trading",
-      "url": "https://github.com/stefan-jansen/machine-learning-for-trading",
+      "name": "hexstrike-ai",
+      "url": "https://github.com/0x4m4/hexstrike-ai",
       "category": "开发框架",
-      "description": "Code for Machine Learning for Trading, 3rd edition — from data sourcing t…",
+      "description": "HexStrike AI MCP Agents is an advanced MCP server that lets AI agents (Cl…",
       "tags": [
-        "algorithmic trading",
-        "artificial intelligence",
-        "backtesting"
+        "0x4m4",
+        "ai",
+        "ai agents"
       ],
-      "stars": 22225,
-      "growth": 137
+      "stars": 14159,
+      "growth": 189
     },
     {
       "name": "Hands-On-Large-Language-Models",
@@ -205,7 +179,33 @@
         "book",
         "large language models"
       ],
-      "stars": 30564,
+      "stars": 30577,
+      "growth": 148
+    },
+    {
+      "name": "L1B3RT4S",
+      "url": "https://github.com/elder-plinius/L1B3RT4S",
+      "category": "AI 工具",
+      "description": "TOTALLY HARMLESS LIBERATION PROMPTS FOR GOOD LIL AI'S! <NEW_PARADIGM> [DI…",
+      "tags": [
+        "1337",
+        "adversarial attacks",
+        "ai"
+      ],
+      "stars": 23710,
+      "growth": 145
+    },
+    {
+      "name": "machine-learning-for-trading",
+      "url": "https://github.com/stefan-jansen/machine-learning-for-trading",
+      "category": "开发框架",
+      "description": "Code for Machine Learning for Trading, 3rd edition — from data sourcing t…",
+      "tags": [
+        "algorithmic trading",
+        "artificial intelligence",
+        "backtesting"
+      ],
+      "stars": 22243,
       "growth": 136
     },
     {
@@ -218,21 +218,8 @@
         "anthropic",
         "artificial intelligence"
       ],
-      "stars": 29600,
-      "growth": 132
-    },
-    {
-      "name": "ai",
-      "url": "https://github.com/vercel/ai",
-      "category": "开发框架",
-      "description": "The AI Toolkit for TypeScript. From the creators of Next.js, the AI SDK i…",
-      "tags": [
-        "anthropic",
-        "artificial intelligence",
-        "gemini"
-      ],
-      "stars": 28366,
-      "growth": 120
+      "stars": 29620,
+      "growth": 135
     },
     {
       "name": "marimo",
@@ -244,8 +231,21 @@
         "dag",
         "data science"
       ],
-      "stars": 23876,
-      "growth": 106
+      "stars": 23907,
+      "growth": 126
+    },
+    {
+      "name": "ai",
+      "url": "https://github.com/vercel/ai",
+      "category": "开发框架",
+      "description": "The AI Toolkit for TypeScript. From the creators of Next.js, the AI SDK i…",
+      "tags": [
+        "anthropic",
+        "artificial intelligence",
+        "gemini"
+      ],
+      "stars": 28378,
+      "growth": 120
     },
     {
       "name": "awesome-ai-agents",
@@ -257,21 +257,8 @@
         "ai",
         "artificial intelligence"
       ],
-      "stars": 31190,
-      "growth": 101
-    },
-    {
-      "name": "semantica",
-      "url": "https://github.com/semantica-agi/semantica",
-      "category": "开发框架",
-      "description": "Graph-Native Semantic Layer for Trustworthy Enterprise AI",
-      "tags": [
-        "agent memory",
-        "ai",
-        "ai governance"
-      ],
-      "stars": 14952,
-      "growth": 98
+      "stars": 31204,
+      "growth": 106
     },
     {
       "name": "rig",
@@ -283,8 +270,8 @@
         "ai",
         "artificial intelligence"
       ],
-      "stars": 9378,
-      "growth": 94
+      "stars": 9388,
+      "growth": 92
     },
     {
       "name": "h4cker",
@@ -296,8 +283,21 @@
         "ai security",
         "artificial intelligence"
       ],
-      "stars": 30490,
-      "growth": 86
+      "stars": 30501,
+      "growth": 87
+    },
+    {
+      "name": "semantica",
+      "url": "https://github.com/semantica-agi/semantica",
+      "category": "开发框架",
+      "description": "Graph-Native Semantic Layer for Trustworthy Enterprise AI",
+      "tags": [
+        "agent memory",
+        "ai",
+        "ai governance"
+      ],
+      "stars": 14956,
+      "growth": 81
     },
     {
       "name": "Vane",
@@ -309,8 +309,8 @@
         "ai search engine",
         "answering engine"
       ],
-      "stars": 38403,
-      "growth": 73
+      "stars": 38412,
+      "growth": 69
     }
   ]
 }
