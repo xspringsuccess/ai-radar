@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-05",
+  "updatedAt": "2026-12-06",
   "projects": [
     {
       "name": "last30days-skill",
@@ -11,8 +11,8 @@
         "artificial intelligence",
         "automation"
       ],
-      "stars": 80824,
-      "growth": 4308
+      "stars": 81185,
+      "growth": 4158
     },
     {
       "name": "minimind",
@@ -23,8 +23,8 @@
         "artificial intelligence",
         "large language model"
       ],
-      "stars": 75620,
-      "growth": 3266
+      "stars": 75724,
+      "growth": 3042
     },
     {
       "name": "claude-mem",
@@ -36,8 +36,8 @@
         "ai agents",
         "ai memory"
       ],
-      "stars": 121801,
-      "growth": 1515
+      "stars": 121907,
+      "growth": 1389
     },
     {
       "name": "strix",
@@ -49,8 +49,8 @@
         "ai hacking",
         "ai penetration testing"
       ],
-      "stars": 79172,
-      "growth": 1105
+      "stars": 79294,
+      "growth": 1098
     },
     {
       "name": "prompts.chat",
@@ -62,8 +62,8 @@
         "artificial intelligence",
         "awesome list"
       ],
-      "stars": 179293,
-      "growth": 559
+      "stars": 179340,
+      "growth": 515
     },
     {
       "name": "OpenHands",
@@ -75,8 +75,8 @@
         "artificial intelligence",
         "chatgpt"
       ],
-      "stars": 94919,
-      "growth": 436
+      "stars": 94976,
+      "growth": 446
     },
     {
       "name": "LLMs-from-scratch",
@@ -88,8 +88,8 @@
         "artificial intelligence",
         "attention mechanism"
       ],
-      "stars": 109573,
-      "growth": 398
+      "stars": 109611,
+      "growth": 372
     },
     {
       "name": "Deep-Live-Cam",
@@ -101,7 +101,7 @@
         "ai deep fake",
         "ai face"
       ],
-      "stars": 99299,
+      "stars": 99325,
       "growth": 319
     },
     {
@@ -114,8 +114,8 @@
         "artificial intelligence",
         "cnn"
       ],
-      "stars": 71566,
-      "growth": 245
+      "stars": 71604,
+      "growth": 248
     },
     {
       "name": "ai-guide",
@@ -127,34 +127,8 @@
         "ai agent",
         "artificial intelligence"
       ],
-      "stars": 22672,
-      "growth": 211
-    },
-    {
-      "name": "TokenEconomizer",
-      "url": "https://github.com/microsoft/TokenEconomizer",
-      "category": "开发框架",
-      "description": "Experience-Driven Black-Box Cost Control for Coding Agents",
-      "tags": [
-        "agentic ai",
-        "agentic coding",
-        "ai coding"
-      ],
-      "stars": 8384,
-      "growth": 202
-    },
-    {
-      "name": "nautilus_trader",
-      "url": "https://github.com/nautechsystems/nautilus_trader",
-      "category": "AI 工具",
-      "description": "Production-grade Rust-native trading engine with deterministic event-driv…",
-      "tags": [
-        "algorithmic trading engine",
-        "artificial intelligence",
-        "crypto trading"
-      ],
-      "stars": 32067,
-      "growth": 193
+      "stars": 22691,
+      "growth": 221
     },
     {
       "name": "hexstrike-ai",
@@ -166,34 +140,34 @@
         "ai",
         "ai agents"
       ],
-      "stars": 14159,
-      "growth": 189
+      "stars": 14180,
+      "growth": 195
     },
     {
-      "name": "Hands-On-Large-Language-Models",
-      "url": "https://github.com/HandsOnLLM/Hands-On-Large-Language-Models",
-      "category": "AI 工具",
-      "description": "Official code repo for the O'Reilly Book - \"Hands-On Large Language Model…",
+      "name": "TokenEconomizer",
+      "url": "https://github.com/microsoft/TokenEconomizer",
+      "category": "开发框架",
+      "description": "Experience-Driven Black-Box Cost Control for Coding Agents",
       "tags": [
+        "agentic ai",
+        "agentic coding",
+        "ai coding"
+      ],
+      "stars": 8416,
+      "growth": 193
+    },
+    {
+      "name": "nautilus_trader",
+      "url": "https://github.com/nautechsystems/nautilus_trader",
+      "category": "AI 工具",
+      "description": "Production-grade Rust-native trading engine with deterministic event-driv…",
+      "tags": [
+        "algorithmic trading engine",
         "artificial intelligence",
-        "book",
-        "large language models"
+        "crypto trading"
       ],
-      "stars": 30577,
-      "growth": 148
-    },
-    {
-      "name": "L1B3RT4S",
-      "url": "https://github.com/elder-plinius/L1B3RT4S",
-      "category": "AI 工具",
-      "description": "TOTALLY HARMLESS LIBERATION PROMPTS FOR GOOD LIL AI'S! <NEW_PARADIGM> [DI…",
-      "tags": [
-        "1337",
-        "adversarial attacks",
-        "ai"
-      ],
-      "stars": 23710,
-      "growth": 145
+      "stars": 32076,
+      "growth": 182
     },
     {
       "name": "machine-learning-for-trading",
@@ -205,8 +179,34 @@
         "artificial intelligence",
         "backtesting"
       ],
-      "stars": 22243,
-      "growth": 136
+      "stars": 22267,
+      "growth": 156
+    },
+    {
+      "name": "L1B3RT4S",
+      "url": "https://github.com/elder-plinius/L1B3RT4S",
+      "category": "AI 工具",
+      "description": "TOTALLY HARMLESS LIBERATION PROMPTS FOR GOOD LIL AI'S! <NEW_PARADIGM> [DI…",
+      "tags": [
+        "1337",
+        "adversarial attacks",
+        "ai"
+      ],
+      "stars": 23723,
+      "growth": 153
+    },
+    {
+      "name": "Hands-On-Large-Language-Models",
+      "url": "https://github.com/HandsOnLLM/Hands-On-Large-Language-Models",
+      "category": "AI 工具",
+      "description": "Official code repo for the O'Reilly Book - \"Hands-On Large Language Model…",
+      "tags": [
+        "artificial intelligence",
+        "book",
+        "large language models"
+      ],
+      "stars": 30589,
+      "growth": 151
     },
     {
       "name": "repomix",
@@ -218,8 +218,8 @@
         "anthropic",
         "artificial intelligence"
       ],
-      "stars": 29620,
-      "growth": 135
+      "stars": 29646,
+      "growth": 148
     },
     {
       "name": "marimo",
@@ -231,8 +231,8 @@
         "dag",
         "data science"
       ],
-      "stars": 23907,
-      "growth": 126
+      "stars": 23937,
+      "growth": 141
     },
     {
       "name": "ai",
@@ -244,8 +244,8 @@
         "artificial intelligence",
         "gemini"
       ],
-      "stars": 28378,
-      "growth": 120
+      "stars": 28394,
+      "growth": 119
     },
     {
       "name": "awesome-ai-agents",
@@ -257,21 +257,8 @@
         "ai",
         "artificial intelligence"
       ],
-      "stars": 31204,
-      "growth": 106
-    },
-    {
-      "name": "rig",
-      "url": "https://github.com/0xPlaygrounds/rig",
-      "category": "开发框架",
-      "description": "⚙️🦀 Build modular and scalable LLM Applications in Rust",
-      "tags": [
-        "agent",
-        "ai",
-        "artificial intelligence"
-      ],
-      "stars": 9388,
-      "growth": 92
+      "stars": 31215,
+      "growth": 104
     },
     {
       "name": "h4cker",
@@ -283,8 +270,34 @@
         "ai security",
         "artificial intelligence"
       ],
-      "stars": 30501,
-      "growth": 87
+      "stars": 30514,
+      "growth": 92
+    },
+    {
+      "name": "AutoGPT",
+      "url": "https://github.com/Significant-Gravitas/AutoGPT",
+      "category": "开发框架",
+      "description": "AutoGPT gives you a team of AI experts for research, content, sales, and …",
+      "tags": [
+        "agentic ai",
+        "agentic workflow",
+        "agents"
+      ],
+      "stars": 188302,
+      "growth": 88
+    },
+    {
+      "name": "rig",
+      "url": "https://github.com/0xPlaygrounds/rig",
+      "category": "开发框架",
+      "description": "⚙️🦀 Build modular and scalable LLM Applications in Rust",
+      "tags": [
+        "agent",
+        "ai",
+        "artificial intelligence"
+      ],
+      "stars": 9393,
+      "growth": 85
     },
     {
       "name": "semantica",
@@ -296,21 +309,8 @@
         "ai",
         "ai governance"
       ],
-      "stars": 14956,
-      "growth": 81
-    },
-    {
-      "name": "Vane",
-      "url": "https://github.com/ItzCrazyKns/Vane",
-      "category": "开发框架",
-      "description": "Vane is an AI-powered answering engine.",
-      "tags": [
-        "ai agents",
-        "ai search engine",
-        "answering engine"
-      ],
-      "stars": 38412,
-      "growth": 69
+      "stars": 14960,
+      "growth": 71
     }
   ]
 }
