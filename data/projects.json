@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-07",
+  "updatedAt": "2026-12-08",
   "projects": [
     {
       "name": "last30days-skill",
@@ -11,8 +11,8 @@
         "artificial intelligence",
         "automation"
       ],
-      "stars": 81652,
-      "growth": 3841
+      "stars": 82178,
+      "growth": 3417
     },
     {
       "name": "minimind",
@@ -23,8 +23,8 @@
         "artificial intelligence",
         "large language model"
       ],
-      "stars": 75852,
-      "growth": 2503
+      "stars": 76039,
+      "growth": 1847
     },
     {
       "name": "claude-mem",
@@ -36,8 +36,8 @@
         "ai agents",
         "ai memory"
       ],
-      "stars": 122075,
-      "growth": 1334
+      "stars": 122191,
+      "growth": 1083
     },
     {
       "name": "strix",
@@ -49,8 +49,8 @@
         "ai hacking",
         "ai penetration testing"
       ],
-      "stars": 79427,
-      "growth": 1095
+      "stars": 79576,
+      "growth": 1007
     },
     {
       "name": "prompts.chat",
@@ -62,8 +62,8 @@
         "artificial intelligence",
         "awesome list"
       ],
-      "stars": 179396,
-      "growth": 481
+      "stars": 179498,
+      "growth": 474
     },
     {
       "name": "OpenHands",
@@ -75,8 +75,8 @@
         "artificial intelligence",
         "chatgpt"
       ],
-      "stars": 95045,
-      "growth": 448
+      "stars": 95136,
+      "growth": 450
     },
     {
       "name": "LLMs-from-scratch",
@@ -88,8 +88,8 @@
         "artificial intelligence",
         "attention mechanism"
       ],
-      "stars": 109664,
-      "growth": 337
+      "stars": 109709,
+      "growth": 319
     },
     {
       "name": "Deep-Live-Cam",
@@ -101,21 +101,8 @@
         "ai deep fake",
         "ai face"
       ],
-      "stars": 99340,
-      "growth": 309
-    },
-    {
-      "name": "AI-For-Beginners",
-      "url": "https://github.com/microsoft/AI-For-Beginners",
-      "category": "生成式媒体",
-      "description": "12 Weeks, 24 Lessons, AI for All!",
-      "tags": [
-        "ai",
-        "artificial intelligence",
-        "cnn"
-      ],
-      "stars": 71640,
-      "growth": 230
+      "stars": 99359,
+      "growth": 293
     },
     {
       "name": "hexstrike-ai",
@@ -127,21 +114,21 @@
         "ai",
         "ai agents"
       ],
-      "stars": 14234,
+      "stars": 14280,
       "growth": 227
     },
     {
-      "name": "ai-guide",
-      "url": "https://github.com/liyupi/ai-guide",
-      "category": "开发框架",
-      "description": "程序员鱼皮的 AI 资源大全 + Vibe Coding 零基础教程，分享 OpenClaw 保姆级教程、大模型玩法（DeepSeek / GPT…",
+      "name": "AI-For-Beginners",
+      "url": "https://github.com/microsoft/AI-For-Beginners",
+      "category": "生成式媒体",
+      "description": "12 Weeks, 24 Lessons, AI for All!",
       "tags": [
         "ai",
-        "ai agent",
-        "artificial intelligence"
+        "artificial intelligence",
+        "cnn"
       ],
-      "stars": 22711,
-      "growth": 199
+      "stars": 71661,
+      "growth": 195
     },
     {
       "name": "TokenEconomizer",
@@ -153,21 +140,8 @@
         "agentic coding",
         "ai coding"
       ],
-      "stars": 8443,
-      "growth": 189
-    },
-    {
-      "name": "nautilus_trader",
-      "url": "https://github.com/nautechsystems/nautilus_trader",
-      "category": "AI 工具",
-      "description": "Production-grade Rust-native trading engine with deterministic event-driv…",
-      "tags": [
-        "algorithmic trading engine",
-        "artificial intelligence",
-        "crypto trading"
-      ],
-      "stars": 32104,
-      "growth": 174
+      "stars": 8469,
+      "growth": 175
     },
     {
       "name": "repomix",
@@ -179,34 +153,34 @@
         "anthropic",
         "artificial intelligence"
       ],
-      "stars": 29691,
-      "growth": 169
+      "stars": 29731,
+      "growth": 174
     },
     {
-      "name": "machine-learning-for-trading",
-      "url": "https://github.com/stefan-jansen/machine-learning-for-trading",
-      "category": "开发框架",
-      "description": "Code for Machine Learning for Trading, 3rd edition — from data sourcing t…",
-      "tags": [
-        "algorithmic trading",
-        "artificial intelligence",
-        "backtesting"
-      ],
-      "stars": 22282,
-      "growth": 157
-    },
-    {
-      "name": "L1B3RT4S",
-      "url": "https://github.com/elder-plinius/L1B3RT4S",
+      "name": "nautilus_trader",
+      "url": "https://github.com/nautechsystems/nautilus_trader",
       "category": "AI 工具",
-      "description": "TOTALLY HARMLESS LIBERATION PROMPTS FOR GOOD LIL AI'S! <NEW_PARADIGM> [DI…",
+      "description": "Production-grade Rust-native trading engine with deterministic event-driv…",
       "tags": [
-        "1337",
-        "adversarial attacks",
-        "ai"
+        "algorithmic trading engine",
+        "artificial intelligence",
+        "crypto trading"
       ],
-      "stars": 23738,
-      "growth": 153
+      "stars": 32137,
+      "growth": 166
+    },
+    {
+      "name": "ai-guide",
+      "url": "https://github.com/liyupi/ai-guide",
+      "category": "开发框架",
+      "description": "程序员鱼皮的 AI 资源大全 + Vibe Coding 零基础教程，分享 OpenClaw 保姆级教程、大模型玩法（DeepSeek / GPT…",
+      "tags": [
+        "ai",
+        "ai agent",
+        "artificial intelligence"
+      ],
+      "stars": 22731,
+      "growth": 160
     },
     {
       "name": "marimo",
@@ -218,8 +192,8 @@
         "dag",
         "data science"
       ],
-      "stars": 23957,
-      "growth": 151
+      "stars": 23978,
+      "growth": 148
     },
     {
       "name": "ai",
@@ -231,21 +205,21 @@
         "artificial intelligence",
         "gemini"
       ],
-      "stars": 28425,
-      "growth": 136
+      "stars": 28439,
+      "growth": 123
     },
     {
-      "name": "awesome-ai-agents",
-      "url": "https://github.com/e2b-dev/awesome-ai-agents",
+      "name": "machine-learning-for-trading",
+      "url": "https://github.com/stefan-jansen/machine-learning-for-trading",
       "category": "开发框架",
-      "description": "A list of AI autonomous agents",
+      "description": "Code for Machine Learning for Trading, 3rd edition — from data sourcing t…",
       "tags": [
-        "agent",
-        "ai",
-        "artificial intelligence"
+        "algorithmic trading",
+        "artificial intelligence",
+        "backtesting"
       ],
-      "stars": 31233,
-      "growth": 111
+      "stars": 22291,
+      "growth": 112
     },
     {
       "name": "AutoGPT",
@@ -257,8 +231,8 @@
         "agentic workflow",
         "agents"
       ],
-      "stars": 188327,
-      "growth": 97
+      "stars": 188356,
+      "growth": 110
     },
     {
       "name": "h4cker",
@@ -270,8 +244,21 @@
         "ai security",
         "artificial intelligence"
       ],
-      "stars": 30536,
-      "growth": 95
+      "stars": 30557,
+      "growth": 96
+    },
+    {
+      "name": "awesome-ai-agents",
+      "url": "https://github.com/e2b-dev/awesome-ai-agents",
+      "category": "开发框架",
+      "description": "A list of AI autonomous agents",
+      "tags": [
+        "agent",
+        "ai",
+        "artificial intelligence"
+      ],
+      "stars": 31247,
+      "growth": 92
     },
     {
       "name": "Hands-On-Large-Language-Models",
@@ -283,34 +270,47 @@
         "book",
         "large language models"
       ],
-      "stars": 30598,
-      "growth": 87
-    },
-    {
-      "name": "rig",
-      "url": "https://github.com/0xPlaygrounds/rig",
-      "category": "开发框架",
-      "description": "⚙️🦀 Build modular and scalable LLM Applications in Rust",
-      "tags": [
-        "agent",
-        "ai",
-        "artificial intelligence"
-      ],
-      "stars": 9404,
+      "stars": 30615,
       "growth": 85
     },
     {
-      "name": "cs249r_book",
-      "url": "https://github.com/harvard-edge/cs249r_book",
-      "category": "开发框架",
-      "description": "Machine Learning Systems: Foundations, Scaling, Agentic AI, and Physical …",
+      "name": "InvokeAI",
+      "url": "https://github.com/invoke-ai/InvokeAI",
+      "category": "生成式媒体",
+      "description": "Invoke is a leading creative engine that uses image and video generation …",
       "tags": [
-        "agentic ai",
-        "ai agents",
-        "artificial intelligence"
+        "ai art",
+        "artificial intelligence",
+        "generative art"
       ],
-      "stars": 30408,
-      "growth": 67
+      "stars": 29285,
+      "growth": 84
+    },
+    {
+      "name": "L1B3RT4S",
+      "url": "https://github.com/elder-plinius/L1B3RT4S",
+      "category": "AI 工具",
+      "description": "TOTALLY HARMLESS LIBERATION PROMPTS FOR GOOD LIL AI'S! <NEW_PARADIGM> [DI…",
+      "tags": [
+        "1337",
+        "adversarial attacks",
+        "ai"
+      ],
+      "stars": 23752,
+      "growth": 81
+    },
+    {
+      "name": "semantica",
+      "url": "https://github.com/semantica-agi/semantica",
+      "category": "开发框架",
+      "description": "Graph-Native Semantic Layer for Trustworthy Enterprise AI",
+      "tags": [
+        "ai",
+        "ai governance",
+        "ai infrastructure"
+      ],
+      "stars": 14988,
+      "growth": 73
     }
   ]
 }
