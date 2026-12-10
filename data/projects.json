@@ -1,56 +1,18 @@
 {
-  "updatedAt": "2026-12-09",
+  "updatedAt": "2026-12-10",
   "projects": [
     {
-      "name": "last30days-skill",
-      "url": "https://github.com/mvanhorn/last30days-skill",
+      "name": "AutoGPT",
+      "url": "https://github.com/Significant-Gravitas/AutoGPT",
       "category": "开发框架",
-      "description": "The #1 agentic social search engine. AI agent skill that researches any t…",
+      "description": "AutoGPT gives you a team of AI experts for research, content, sales, and …",
       "tags": [
-        "agent skills",
-        "artificial intelligence",
-        "automation"
+        "agentic ai",
+        "agentic workflow",
+        "agents"
       ],
-      "stars": 82629,
-      "growth": 3097
-    },
-    {
-      "name": "minimind",
-      "url": "https://github.com/jingyaogong/minimind",
-      "category": "AI 工具",
-      "description": "🧠 两小时从 0 训出你的 64M 大模型。Train your own 64M LLM from scratch in 2 hours.",
-      "tags": [
-        "artificial intelligence",
-        "large language model"
-      ],
-      "stars": 76219,
-      "growth": 1435
-    },
-    {
-      "name": "strix",
-      "url": "https://github.com/usestrix/strix",
-      "category": "开发框架",
-      "description": "Open-source AI penetration testing tool to find and fix your app’s vulner…",
-      "tags": [
-        "agents",
-        "ai hacking",
-        "ai penetration testing"
-      ],
-      "stars": 79715,
-      "growth": 971
-    },
-    {
-      "name": "claude-mem",
-      "url": "https://github.com/thedotmack/claude-mem",
-      "category": "开发框架",
-      "description": "Persistent Context Across Sessions for Every Agent – Captures everything …",
-      "tags": [
-        "ai",
-        "ai agents",
-        "ai memory"
-      ],
-      "stars": 122308,
-      "growth": 920
+      "stars": 188424,
+      "growth": 0
     },
     {
       "name": "prompts.chat",
@@ -62,21 +24,21 @@
         "artificial intelligence",
         "awesome list"
       ],
-      "stars": 179632,
-      "growth": 503
+      "stars": 179774,
+      "growth": 0
     },
     {
-      "name": "OpenHands",
-      "url": "https://github.com/OpenHands/OpenHands",
+      "name": "claude-mem",
+      "url": "https://github.com/thedotmack/claude-mem",
       "category": "开发框架",
-      "description": "🙌 OpenHands: AI-Driven Development",
+      "description": "Persistent Context Across Sessions for Every Agent – Captures everything …",
       "tags": [
-        "agent",
-        "artificial intelligence",
-        "chatgpt"
+        "ai",
+        "ai agents",
+        "ai memory"
       ],
-      "stars": 95210,
-      "growth": 445
+      "stars": 122468,
+      "growth": 0
     },
     {
       "name": "LLMs-from-scratch",
@@ -88,21 +50,8 @@
         "artificial intelligence",
         "attention mechanism"
       ],
-      "stars": 109754,
-      "growth": 284
-    },
-    {
-      "name": "LibreChat",
-      "url": "https://github.com/LibreChat-AI/LibreChat",
-      "category": "生成式媒体",
-      "description": "The open-source, self-hosted AI platform. Unified access to OpenAI, Claud…",
-      "tags": [
-        "agentic ai",
-        "ai",
-        "ai agents"
-      ],
-      "stars": 48019,
-      "growth": 252
+      "stars": 109792,
+      "growth": 0
     },
     {
       "name": "Deep-Live-Cam",
@@ -114,21 +63,59 @@
         "ai deep fake",
         "ai face"
       ],
-      "stars": 99391,
-      "growth": 235
+      "stars": 99421,
+      "growth": 0
     },
     {
-      "name": "hexstrike-ai",
-      "url": "https://github.com/0x4m4/hexstrike-ai",
+      "name": "OpenHands",
+      "url": "https://github.com/OpenHands/OpenHands",
       "category": "开发框架",
-      "description": "HexStrike AI MCP Agents is an advanced MCP server that lets AI agents (Cl…",
+      "description": "🙌 OpenHands: AI-Driven Development",
       "tags": [
-        "0x4m4",
-        "ai",
-        "ai agents"
+        "agent",
+        "artificial intelligence",
+        "chatgpt"
       ],
-      "stars": 14313,
-      "growth": 200
+      "stars": 95291,
+      "growth": 0
+    },
+    {
+      "name": "last30days-skill",
+      "url": "https://github.com/mvanhorn/last30days-skill",
+      "category": "开发框架",
+      "description": "The #1 agentic social search engine. AI agent skill that researches any t…",
+      "tags": [
+        "agent skills",
+        "artificial intelligence",
+        "automation"
+      ],
+      "stars": 83099,
+      "growth": 0
+    },
+    {
+      "name": "strix",
+      "url": "https://github.com/usestrix/strix",
+      "category": "开发框架",
+      "description": "Open-source AI penetration testing tool to find and fix your app’s vulner…",
+      "tags": [
+        "agents",
+        "ai hacking",
+        "ai penetration testing"
+      ],
+      "stars": 79874,
+      "growth": 0
+    },
+    {
+      "name": "minimind",
+      "url": "https://github.com/jingyaogong/minimind",
+      "category": "AI 工具",
+      "description": "🧠 两小时从 0 训出你的 64M 大模型。Train your own 64M LLM from scratch in 2 hours.",
+      "tags": [
+        "artificial intelligence",
+        "large language model"
+      ],
+      "stars": 76410,
+      "growth": 0
     },
     {
       "name": "AI-For-Beginners",
@@ -140,21 +127,86 @@
         "artificial intelligence",
         "cnn"
       ],
-      "stars": 71699,
-      "growth": 181
+      "stars": 71716,
+      "growth": 0
     },
     {
-      "name": "repomix",
-      "url": "https://github.com/yamadashy/repomix",
-      "category": "AI 应用",
-      "description": "📦 Repomix is a powerful tool that packs your entire repository into a si…",
+      "name": "LibreChat",
+      "url": "https://github.com/LibreChat-AI/LibreChat",
+      "category": "生成式媒体",
+      "description": "The open-source, self-hosted AI platform. Unified access to OpenAI, Claud…",
+      "tags": [
+        "agentic ai",
+        "ai",
+        "ai agents"
+      ],
+      "stars": 48063,
+      "growth": 0
+    },
+    {
+      "name": "kong",
+      "url": "https://github.com/Kong/kong",
+      "category": "AI 工具",
+      "description": "🦍 The API and AI Gateway",
       "tags": [
         "ai",
-        "anthropic",
-        "artificial intelligence"
+        "ai gateway",
+        "api gateway"
       ],
-      "stars": 29760,
-      "growth": 176
+      "stars": 44475,
+      "growth": 0
+    },
+    {
+      "name": "Vane",
+      "url": "https://github.com/ItzCrazyKns/Vane",
+      "category": "开发框架",
+      "description": "Vane is an AI-powered answering engine.",
+      "tags": [
+        "ai agents",
+        "ai search engine",
+        "answering engine"
+      ],
+      "stars": 38480,
+      "growth": 0
+    },
+    {
+      "name": "500-AI-Machine-learning-Deep-learning-Computer-vision-NLP-Projects-with-code",
+      "url": "https://github.com/ashishpatel26/500-AI-Machine-learning-Deep-learning-Computer-vision-NLP-Projects-with-code",
+      "category": "生成式媒体",
+      "description": "500 AI Machine learning Deep learning Computer vision NLP Projects with c…",
+      "tags": [
+        "artificial intelligence",
+        "artificial intelligence projects",
+        "awesome"
+      ],
+      "stars": 38044,
+      "growth": 0
+    },
+    {
+      "name": "DragGAN",
+      "url": "https://github.com/XingangPan/DragGAN",
+      "category": "生成式媒体",
+      "description": "Official Code for DragGAN (SIGGRAPH 2023)",
+      "tags": [
+        "artificial intelligence",
+        "generative adversarial network",
+        "generative models"
+      ],
+      "stars": 35818,
+      "growth": 0
+    },
+    {
+      "name": "spaCy",
+      "url": "https://github.com/explosion/spaCy",
+      "category": "AI 工具",
+      "description": "💫 Industrial-strength Natural Language Processing (NLP) in Python",
+      "tags": [
+        "ai",
+        "artificial intelligence",
+        "cython"
+      ],
+      "stars": 34135,
+      "growth": 0
     },
     {
       "name": "nautilus_trader",
@@ -166,138 +218,34 @@
         "artificial intelligence",
         "crypto trading"
       ],
-      "stars": 32171,
-      "growth": 168
+      "stars": 32194,
+      "growth": 0
     },
     {
-      "name": "TokenEconomizer",
-      "url": "https://github.com/microsoft/TokenEconomizer",
-      "category": "开发框架",
-      "description": "Experience-Driven Black-Box Cost Control for Coding Agents",
-      "tags": [
-        "agentic ai",
-        "agentic coding",
-        "ai coding"
-      ],
-      "stars": 8498,
-      "growth": 168
-    },
-    {
-      "name": "marimo",
-      "url": "https://github.com/marimo-team/marimo",
+      "name": "pytorch-lightning",
+      "url": "https://github.com/Lightning-AI/pytorch-lightning",
       "category": "AI 工具",
-      "description": "A reactive notebook for Python — run reproducible experiments, query with…",
+      "description": "Pretrain, finetune ANY AI model of ANY size on 1 or 10,000+ GPUs with zer…",
       "tags": [
+        "ai",
         "artificial intelligence",
-        "dag",
         "data science"
       ],
-      "stars": 23991,
-      "growth": 137
+      "stars": 31506,
+      "growth": 0
     },
     {
-      "name": "AutoGPT",
-      "url": "https://github.com/Significant-Gravitas/AutoGPT",
-      "category": "开发框架",
-      "description": "AutoGPT gives you a team of AI experts for research, content, sales, and …",
-      "tags": [
-        "agentic ai",
-        "agentic workflow",
-        "agents"
-      ],
-      "stars": 188388,
-      "growth": 134
-    },
-    {
-      "name": "ai-guide",
-      "url": "https://github.com/liyupi/ai-guide",
-      "category": "开发框架",
-      "description": "程序员鱼皮的 AI 资源大全 + Vibe Coding 零基础教程，分享 OpenClaw 保姆级教程、大模型玩法（DeepSeek / GPT…",
+      "name": "AI-Expert-Roadmap",
+      "url": "https://github.com/AMAI-GmbH/AI-Expert-Roadmap",
+      "category": "AI 工具",
+      "description": "Roadmap to becoming an Artificial Intelligence Expert in 2022",
       "tags": [
         "ai",
-        "ai agent",
+        "ai roadmap",
         "artificial intelligence"
       ],
-      "stars": 22747,
-      "growth": 132
-    },
-    {
-      "name": "ai",
-      "url": "https://github.com/vercel/ai",
-      "category": "开发框架",
-      "description": "The AI Toolkit for TypeScript. From the creators of Next.js, the AI SDK i…",
-      "tags": [
-        "anthropic",
-        "artificial intelligence",
-        "gemini"
-      ],
-      "stars": 28465,
-      "growth": 128
-    },
-    {
-      "name": "machine-learning-for-trading",
-      "url": "https://github.com/stefan-jansen/machine-learning-for-trading",
-      "category": "开发框架",
-      "description": "Code for Machine Learning for Trading, 3rd edition — from data sourcing t…",
-      "tags": [
-        "algorithmic trading",
-        "artificial intelligence",
-        "backtesting"
-      ],
-      "stars": 22308,
-      "growth": 115
-    },
-    {
-      "name": "InvokeAI",
-      "url": "https://github.com/invoke-ai/InvokeAI",
-      "category": "生成式媒体",
-      "description": "Invoke is a leading creative engine that uses image and video generation …",
-      "tags": [
-        "ai art",
-        "artificial intelligence",
-        "generative art"
-      ],
-      "stars": 29306,
-      "growth": 93
-    },
-    {
-      "name": "h4cker",
-      "url": "https://github.com/The-Art-of-Hacking/h4cker",
-      "category": "AI 工具",
-      "description": "This repository is maintained by Omar Santos (@santosomar) and includes t…",
-      "tags": [
-        "ai",
-        "ai security",
-        "artificial intelligence"
-      ],
-      "stars": 30568,
-      "growth": 90
-    },
-    {
-      "name": "L1B3RT4S",
-      "url": "https://github.com/elder-plinius/L1B3RT4S",
-      "category": "AI 工具",
-      "description": "TOTALLY HARMLESS LIBERATION PROMPTS FOR GOOD LIL AI'S! <NEW_PARADIGM> [DI…",
-      "tags": [
-        "1337",
-        "adversarial attacks",
-        "ai"
-      ],
-      "stars": 23771,
-      "growth": 87
-    },
-    {
-      "name": "Hands-On-Large-Language-Models",
-      "url": "https://github.com/HandsOnLLM/Hands-On-Large-Language-Models",
-      "category": "AI 工具",
-      "description": "Official code repo for the O'Reilly Book - \"Hands-On Large Language Model…",
-      "tags": [
-        "artificial intelligence",
-        "book",
-        "large language models"
-      ],
-      "stars": 30632,
-      "growth": 85
+      "stars": 31383,
+      "growth": 0
     },
     {
       "name": "awesome-ai-agents",
@@ -309,8 +257,60 @@
         "ai",
         "artificial intelligence"
       ],
-      "stars": 31261,
-      "growth": 82
+      "stars": 31283,
+      "growth": 0
+    },
+    {
+      "name": "Hands-On-Large-Language-Models",
+      "url": "https://github.com/HandsOnLLM/Hands-On-Large-Language-Models",
+      "category": "AI 工具",
+      "description": "Official code repo for the O'Reilly Book - \"Hands-On Large Language Model…",
+      "tags": [
+        "artificial intelligence",
+        "book",
+        "large language models"
+      ],
+      "stars": 30639,
+      "growth": 0
+    },
+    {
+      "name": "h4cker",
+      "url": "https://github.com/The-Art-of-Hacking/h4cker",
+      "category": "AI 工具",
+      "description": "This repository is maintained by Omar Santos (@santosomar) and includes t…",
+      "tags": [
+        "ai",
+        "ai security",
+        "artificial intelligence"
+      ],
+      "stars": 30586,
+      "growth": 0
+    },
+    {
+      "name": "cs249r_book",
+      "url": "https://github.com/harvard-edge/cs249r_book",
+      "category": "开发框架",
+      "description": "Machine Learning Systems: Foundations, Scaling, Agentic AI, and Physical …",
+      "tags": [
+        "agentic ai",
+        "ai agents",
+        "artificial intelligence"
+      ],
+      "stars": 30439,
+      "growth": 0
+    },
+    {
+      "name": "sim",
+      "url": "https://github.com/simstudioai/sim",
+      "category": "开发框架",
+      "description": "Sim is the collaborative workspace to build, deploy, and monitor AI agent…",
+      "tags": [
+        "agent workflow",
+        "agentic workflow",
+        "agents"
+      ],
+      "stars": 30298,
+      "growth": 0
     }
   ]
 }
