@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-13",
+  "updatedAt": "2026-12-14",
   "projects": [
     {
       "name": "last30days-skill",
@@ -11,8 +11,8 @@
         "artificial intelligence",
         "automation"
       ],
-      "stars": 84020,
-      "growth": 2835
+      "stars": 84361,
+      "growth": 2709
     },
     {
       "name": "minimind",
@@ -23,8 +23,8 @@
         "artificial intelligence",
         "large language model"
       ],
-      "stars": 76773,
-      "growth": 1049
+      "stars": 76926,
+      "growth": 1074
     },
     {
       "name": "strix",
@@ -36,8 +36,8 @@
         "ai hacking",
         "ai penetration testing"
       ],
-      "stars": 80219,
-      "growth": 925
+      "stars": 80405,
+      "growth": 978
     },
     {
       "name": "claude-mem",
@@ -49,8 +49,8 @@
         "ai agents",
         "ai memory"
       ],
-      "stars": 122765,
-      "growth": 858
+      "stars": 122885,
+      "growth": 810
     },
     {
       "name": "TokenEconomizer",
@@ -62,8 +62,8 @@
         "agentic coding",
         "ai coding"
       ],
-      "stars": 9031,
-      "growth": 615
+      "stars": 9121,
+      "growth": 678
     },
     {
       "name": "prompts.chat",
@@ -75,8 +75,8 @@
         "artificial intelligence",
         "awesome list"
       ],
-      "stars": 179951,
-      "growth": 611
+      "stars": 180017,
+      "growth": 621
     },
     {
       "name": "OpenHands",
@@ -88,8 +88,8 @@
         "artificial intelligence",
         "chatgpt"
       ],
-      "stars": 95468,
-      "growth": 492
+      "stars": 95540,
+      "growth": 495
     },
     {
       "name": "LLMs-from-scratch",
@@ -101,8 +101,8 @@
         "artificial intelligence",
         "attention mechanism"
       ],
-      "stars": 109922,
-      "growth": 311
+      "stars": 109968,
+      "growth": 304
     },
     {
       "name": "LibreChat",
@@ -114,8 +114,8 @@
         "ai",
         "ai agents"
       ],
-      "stars": 48162,
-      "growth": 286
+      "stars": 48212,
+      "growth": 300
     },
     {
       "name": "hexstrike-ai",
@@ -127,8 +127,8 @@
         "ai",
         "ai agents"
       ],
-      "stars": 14437,
-      "growth": 257
+      "stars": 14471,
+      "growth": 237
     },
     {
       "name": "repomix",
@@ -140,8 +140,8 @@
         "anthropic",
         "artificial intelligence"
       ],
-      "stars": 29871,
-      "growth": 225
+      "stars": 29904,
+      "growth": 213
     },
     {
       "name": "nautilus_trader",
@@ -153,34 +153,8 @@
         "artificial intelligence",
         "crypto trading"
       ],
-      "stars": 32275,
-      "growth": 199
-    },
-    {
-      "name": "AutoGPT",
-      "url": "https://github.com/Significant-Gravitas/AutoGPT",
-      "category": "开发框架",
-      "description": "AutoGPT gives you a team of AI experts for research, content, sales, and …",
-      "tags": [
-        "agentic ai",
-        "agentic workflow",
-        "agents"
-      ],
-      "stars": 188490,
-      "growth": 188
-    },
-    {
-      "name": "AI-For-Beginners",
-      "url": "https://github.com/microsoft/AI-For-Beginners",
-      "category": "生成式媒体",
-      "description": "12 Weeks, 24 Lessons, AI for All!",
-      "tags": [
-        "ai",
-        "artificial intelligence",
-        "cnn"
-      ],
-      "stars": 71788,
-      "growth": 184
+      "stars": 32315,
+      "growth": 211
     },
     {
       "name": "ai-guide",
@@ -192,8 +166,21 @@
         "ai agent",
         "artificial intelligence"
       ],
-      "stars": 22874,
-      "growth": 183
+      "stars": 22910,
+      "growth": 199
+    },
+    {
+      "name": "AI-For-Beginners",
+      "url": "https://github.com/microsoft/AI-For-Beginners",
+      "category": "生成式媒体",
+      "description": "12 Weeks, 24 Lessons, AI for All!",
+      "tags": [
+        "ai",
+        "artificial intelligence",
+        "cnn"
+      ],
+      "stars": 71830,
+      "growth": 190
     },
     {
       "name": "Deep-Live-Cam",
@@ -205,8 +192,21 @@
         "ai deep fake",
         "ai face"
       ],
-      "stars": 99500,
-      "growth": 175
+      "stars": 99527,
+      "growth": 187
+    },
+    {
+      "name": "AutoGPT",
+      "url": "https://github.com/Significant-Gravitas/AutoGPT",
+      "category": "开发框架",
+      "description": "AutoGPT gives you a team of AI experts for research, content, sales, and …",
+      "tags": [
+        "agentic ai",
+        "agentic workflow",
+        "agents"
+      ],
+      "stars": 188512,
+      "growth": 185
     },
     {
       "name": "ai",
@@ -218,21 +218,8 @@
         "artificial intelligence",
         "gemini"
       ],
-      "stars": 28536,
-      "growth": 142
-    },
-    {
-      "name": "awesome-ai-agents",
-      "url": "https://github.com/e2b-dev/awesome-ai-agents",
-      "category": "开发框架",
-      "description": "A list of AI autonomous agents",
-      "tags": [
-        "agent",
-        "ai",
-        "artificial intelligence"
-      ],
-      "stars": 31317,
-      "growth": 102
+      "stars": 28553,
+      "growth": 128
     },
     {
       "name": "InvokeAI",
@@ -244,21 +231,8 @@
         "artificial intelligence",
         "generative art"
       ],
-      "stars": 29342,
-      "growth": 98
-    },
-    {
-      "name": "h4cker",
-      "url": "https://github.com/The-Art-of-Hacking/h4cker",
-      "category": "AI 工具",
-      "description": "This repository is maintained by Omar Santos (@santosomar) and includes t…",
-      "tags": [
-        "ai",
-        "ai security",
-        "artificial intelligence"
-      ],
-      "stars": 30610,
-      "growth": 96
+      "stars": 29353,
+      "growth": 97
     },
     {
       "name": "machine-learning-for-trading",
@@ -270,34 +244,34 @@
         "artificial intelligence",
         "backtesting"
       ],
-      "stars": 22361,
-      "growth": 94
+      "stars": 22377,
+      "growth": 95
     },
     {
-      "name": "marimo",
-      "url": "https://github.com/marimo-team/marimo",
-      "category": "AI 工具",
-      "description": "A reactive notebook for Python — run reproducible experiments, query with…",
+      "name": "awesome-ai-agents",
+      "url": "https://github.com/e2b-dev/awesome-ai-agents",
+      "category": "开发框架",
+      "description": "A list of AI autonomous agents",
       "tags": [
-        "artificial intelligence",
-        "dag",
-        "data science"
+        "agent",
+        "ai",
+        "artificial intelligence"
       ],
-      "stars": 24027,
-      "growth": 90
+      "stars": 31326,
+      "growth": 93
     },
     {
-      "name": "Book-Mathematical-Foundation-of-Reinforcement-Learning",
-      "url": "https://github.com/MathFoundationRL/Book-Mathematical-Foundation-of-Reinforcement-Learning",
-      "category": "AI 工具",
-      "description": "This is the homepage of a new book entitled \"Mathematical Foundations of …",
+      "name": "500-AI-Machine-learning-Deep-learning-Computer-vision-NLP-Projects-with-code",
+      "url": "https://github.com/ashishpatel26/500-AI-Machine-learning-Deep-learning-Computer-vision-NLP-Projects-with-code",
+      "category": "生成式媒体",
+      "description": "500 AI Machine learning Deep learning Computer vision NLP Projects with c…",
       "tags": [
         "artificial intelligence",
-        "book",
-        "courses"
+        "artificial intelligence projects",
+        "awesome"
       ],
-      "stars": 18739,
-      "growth": 90
+      "stars": 38090,
+      "growth": 89
     },
     {
       "name": "Vane",
@@ -309,8 +283,34 @@
         "ai search engine",
         "answering engine"
       ],
-      "stars": 38505,
-      "growth": 87
+      "stars": 38519,
+      "growth": 88
+    },
+    {
+      "name": "marimo",
+      "url": "https://github.com/marimo-team/marimo",
+      "category": "AI 工具",
+      "description": "A reactive notebook for Python — run reproducible experiments, query with…",
+      "tags": [
+        "artificial intelligence",
+        "dag",
+        "data science"
+      ],
+      "stars": 24041,
+      "growth": 84
+    },
+    {
+      "name": "h4cker",
+      "url": "https://github.com/The-Art-of-Hacking/h4cker",
+      "category": "AI 工具",
+      "description": "This repository is maintained by Omar Santos (@santosomar) and includes t…",
+      "tags": [
+        "ai",
+        "ai security",
+        "artificial intelligence"
+      ],
+      "stars": 30618,
+      "growth": 82
     }
   ]
 }
