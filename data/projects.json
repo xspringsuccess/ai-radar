@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-14",
+  "updatedAt": "2026-12-15",
   "projects": [
     {
       "name": "last30days-skill",
@@ -11,8 +11,8 @@
         "artificial intelligence",
         "automation"
       ],
-      "stars": 84361,
-      "growth": 2709
+      "stars": 84736,
+      "growth": 2558
     },
     {
       "name": "minimind",
@@ -23,8 +23,8 @@
         "artificial intelligence",
         "large language model"
       ],
-      "stars": 76926,
-      "growth": 1074
+      "stars": 77088,
+      "growth": 1049
     },
     {
       "name": "strix",
@@ -36,8 +36,8 @@
         "ai hacking",
         "ai penetration testing"
       ],
-      "stars": 80405,
-      "growth": 978
+      "stars": 80587,
+      "growth": 1011
     },
     {
       "name": "claude-mem",
@@ -49,8 +49,8 @@
         "ai agents",
         "ai memory"
       ],
-      "stars": 122885,
-      "growth": 810
+      "stars": 123015,
+      "growth": 824
     },
     {
       "name": "TokenEconomizer",
@@ -62,8 +62,8 @@
         "agentic coding",
         "ai coding"
       ],
-      "stars": 9121,
-      "growth": 678
+      "stars": 9275,
+      "growth": 806
     },
     {
       "name": "prompts.chat",
@@ -75,8 +75,8 @@
         "artificial intelligence",
         "awesome list"
       ],
-      "stars": 180017,
-      "growth": 621
+      "stars": 180101,
+      "growth": 603
     },
     {
       "name": "OpenHands",
@@ -88,8 +88,8 @@
         "artificial intelligence",
         "chatgpt"
       ],
-      "stars": 95540,
-      "growth": 495
+      "stars": 95607,
+      "growth": 471
     },
     {
       "name": "LLMs-from-scratch",
@@ -101,8 +101,8 @@
         "artificial intelligence",
         "attention mechanism"
       ],
-      "stars": 109968,
-      "growth": 304
+      "stars": 110026,
+      "growth": 317
     },
     {
       "name": "LibreChat",
@@ -114,34 +114,8 @@
         "ai",
         "ai agents"
       ],
-      "stars": 48212,
-      "growth": 300
-    },
-    {
-      "name": "hexstrike-ai",
-      "url": "https://github.com/0x4m4/hexstrike-ai",
-      "category": "开发框架",
-      "description": "HexStrike AI MCP Agents is an advanced MCP server that lets AI agents (Cl…",
-      "tags": [
-        "0x4m4",
-        "ai",
-        "ai agents"
-      ],
-      "stars": 14471,
-      "growth": 237
-    },
-    {
-      "name": "repomix",
-      "url": "https://github.com/yamadashy/repomix",
-      "category": "AI 应用",
-      "description": "📦 Repomix is a powerful tool that packs your entire repository into a si…",
-      "tags": [
-        "ai",
-        "anthropic",
-        "artificial intelligence"
-      ],
-      "stars": 29904,
-      "growth": 213
+      "stars": 48249,
+      "growth": 283
     },
     {
       "name": "nautilus_trader",
@@ -153,8 +127,21 @@
         "artificial intelligence",
         "crypto trading"
       ],
-      "stars": 32315,
-      "growth": 211
+      "stars": 32364,
+      "growth": 227
+    },
+    {
+      "name": "hexstrike-ai",
+      "url": "https://github.com/0x4m4/hexstrike-ai",
+      "category": "开发框架",
+      "description": "HexStrike AI MCP Agents is an advanced MCP server that lets AI agents (Cl…",
+      "tags": [
+        "0x4m4",
+        "ai",
+        "ai agents"
+      ],
+      "stars": 14498,
+      "growth": 218
     },
     {
       "name": "ai-guide",
@@ -166,8 +153,8 @@
         "ai agent",
         "artificial intelligence"
       ],
-      "stars": 22910,
-      "growth": 199
+      "stars": 22948,
+      "growth": 217
     },
     {
       "name": "AI-For-Beginners",
@@ -179,8 +166,8 @@
         "artificial intelligence",
         "cnn"
       ],
-      "stars": 71830,
-      "growth": 190
+      "stars": 71876,
+      "growth": 215
     },
     {
       "name": "Deep-Live-Cam",
@@ -192,8 +179,34 @@
         "ai deep fake",
         "ai face"
       ],
-      "stars": 99527,
-      "growth": 187
+      "stars": 99571,
+      "growth": 212
+    },
+    {
+      "name": "SparkyFitness",
+      "url": "https://github.com/CodeWithCJ/SparkyFitness",
+      "category": "AI 工具",
+      "description": "SparkyFitness: Built for Families. Powered by AI. Track food, fitness, wa…",
+      "tags": [
+        "ai",
+        "artificial intelligence",
+        "fitness"
+      ],
+      "stars": 7208,
+      "growth": 208
+    },
+    {
+      "name": "repomix",
+      "url": "https://github.com/yamadashy/repomix",
+      "category": "AI 应用",
+      "description": "📦 Repomix is a powerful tool that packs your entire repository into a si…",
+      "tags": [
+        "ai",
+        "anthropic",
+        "artificial intelligence"
+      ],
+      "stars": 29934,
+      "growth": 203
     },
     {
       "name": "AutoGPT",
@@ -205,8 +218,8 @@
         "agentic workflow",
         "agents"
       ],
-      "stars": 188512,
-      "growth": 185
+      "stars": 188529,
+      "growth": 173
     },
     {
       "name": "ai",
@@ -218,21 +231,8 @@
         "artificial intelligence",
         "gemini"
       ],
-      "stars": 28553,
-      "growth": 128
-    },
-    {
-      "name": "InvokeAI",
-      "url": "https://github.com/invoke-ai/InvokeAI",
-      "category": "生成式媒体",
-      "description": "Invoke is a leading creative engine that uses image and video generation …",
-      "tags": [
-        "ai art",
-        "artificial intelligence",
-        "generative art"
-      ],
-      "stars": 29353,
-      "growth": 97
+      "stars": 28575,
+      "growth": 136
     },
     {
       "name": "machine-learning-for-trading",
@@ -244,8 +244,8 @@
         "artificial intelligence",
         "backtesting"
       ],
-      "stars": 22377,
-      "growth": 95
+      "stars": 22398,
+      "growth": 107
     },
     {
       "name": "awesome-ai-agents",
@@ -257,21 +257,8 @@
         "ai",
         "artificial intelligence"
       ],
-      "stars": 31326,
-      "growth": 93
-    },
-    {
-      "name": "500-AI-Machine-learning-Deep-learning-Computer-vision-NLP-Projects-with-code",
-      "url": "https://github.com/ashishpatel26/500-AI-Machine-learning-Deep-learning-Computer-vision-NLP-Projects-with-code",
-      "category": "生成式媒体",
-      "description": "500 AI Machine learning Deep learning Computer vision NLP Projects with c…",
-      "tags": [
-        "artificial intelligence",
-        "artificial intelligence projects",
-        "awesome"
-      ],
-      "stars": 38090,
-      "growth": 89
+      "stars": 31337,
+      "growth": 90
     },
     {
       "name": "Vane",
@@ -283,21 +270,34 @@
         "ai search engine",
         "answering engine"
       ],
-      "stars": 38519,
+      "stars": 38538,
       "growth": 88
     },
     {
-      "name": "marimo",
-      "url": "https://github.com/marimo-team/marimo",
-      "category": "AI 工具",
-      "description": "A reactive notebook for Python — run reproducible experiments, query with…",
+      "name": "500-AI-Machine-learning-Deep-learning-Computer-vision-NLP-Projects-with-code",
+      "url": "https://github.com/ashishpatel26/500-AI-Machine-learning-Deep-learning-Computer-vision-NLP-Projects-with-code",
+      "category": "生成式媒体",
+      "description": "500 AI Machine learning Deep learning Computer vision NLP Projects with c…",
       "tags": [
         "artificial intelligence",
-        "dag",
-        "data science"
+        "artificial intelligence projects",
+        "awesome"
       ],
-      "stars": 24041,
-      "growth": 84
+      "stars": 38108,
+      "growth": 85
+    },
+    {
+      "name": "semantica",
+      "url": "https://github.com/semantica-agi/semantica",
+      "category": "开发框架",
+      "description": "Graph-Native Semantic Layer for Trustworthy Enterprise AI",
+      "tags": [
+        "ai",
+        "ai governance",
+        "ai infrastructure"
+      ],
+      "stars": 15070,
+      "growth": 82
     },
     {
       "name": "h4cker",
@@ -309,8 +309,8 @@
         "ai security",
         "artificial intelligence"
       ],
-      "stars": 30618,
-      "growth": 82
+      "stars": 30628,
+      "growth": 71
     }
   ]
 }
