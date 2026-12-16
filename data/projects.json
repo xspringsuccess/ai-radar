@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-15",
+  "updatedAt": "2026-12-16",
   "projects": [
     {
       "name": "last30days-skill",
@@ -11,20 +11,8 @@
         "artificial intelligence",
         "automation"
       ],
-      "stars": 84736,
-      "growth": 2558
-    },
-    {
-      "name": "minimind",
-      "url": "https://github.com/jingyaogong/minimind",
-      "category": "AI 工具",
-      "description": "🧠 两小时从 0 训出你的 64M 大模型。Train your own 64M LLM from scratch in 2 hours.",
-      "tags": [
-        "artificial intelligence",
-        "large language model"
-      ],
-      "stars": 77088,
-      "growth": 1049
+      "stars": 84940,
+      "growth": 2311
     },
     {
       "name": "strix",
@@ -36,21 +24,20 @@
         "ai hacking",
         "ai penetration testing"
       ],
-      "stars": 80587,
-      "growth": 1011
+      "stars": 80684,
+      "growth": 969
     },
     {
-      "name": "claude-mem",
-      "url": "https://github.com/thedotmack/claude-mem",
-      "category": "开发框架",
-      "description": "Persistent Context Across Sessions for Every Agent – Captures everything …",
+      "name": "minimind",
+      "url": "https://github.com/jingyaogong/minimind",
+      "category": "AI 工具",
+      "description": "🧠 两小时从 0 训出你的 64M 大模型。Train your own 64M LLM from scratch in 2 hours.",
       "tags": [
-        "ai",
-        "ai agents",
-        "ai memory"
+        "artificial intelligence",
+        "large language model"
       ],
-      "stars": 123015,
-      "growth": 824
+      "stars": 77177,
+      "growth": 958
     },
     {
       "name": "TokenEconomizer",
@@ -62,8 +49,21 @@
         "agentic coding",
         "ai coding"
       ],
-      "stars": 9275,
-      "growth": 806
+      "stars": 9316,
+      "growth": 818
+    },
+    {
+      "name": "claude-mem",
+      "url": "https://github.com/thedotmack/claude-mem",
+      "category": "开发框架",
+      "description": "Persistent Context Across Sessions for Every Agent – Captures everything …",
+      "tags": [
+        "ai",
+        "ai agents",
+        "ai memory"
+      ],
+      "stars": 123079,
+      "growth": 771
     },
     {
       "name": "prompts.chat",
@@ -75,8 +75,8 @@
         "artificial intelligence",
         "awesome list"
       ],
-      "stars": 180101,
-      "growth": 603
+      "stars": 180137,
+      "growth": 505
     },
     {
       "name": "OpenHands",
@@ -88,8 +88,8 @@
         "artificial intelligence",
         "chatgpt"
       ],
-      "stars": 95607,
-      "growth": 471
+      "stars": 95666,
+      "growth": 456
     },
     {
       "name": "LLMs-from-scratch",
@@ -101,8 +101,8 @@
         "artificial intelligence",
         "attention mechanism"
       ],
-      "stars": 110026,
-      "growth": 317
+      "stars": 110046,
+      "growth": 292
     },
     {
       "name": "LibreChat",
@@ -114,34 +114,8 @@
         "ai",
         "ai agents"
       ],
-      "stars": 48249,
-      "growth": 283
-    },
-    {
-      "name": "nautilus_trader",
-      "url": "https://github.com/nautechsystems/nautilus_trader",
-      "category": "AI 工具",
-      "description": "Production-grade Rust-native trading engine with deterministic event-driv…",
-      "tags": [
-        "algorithmic trading engine",
-        "artificial intelligence",
-        "crypto trading"
-      ],
-      "stars": 32364,
-      "growth": 227
-    },
-    {
-      "name": "hexstrike-ai",
-      "url": "https://github.com/0x4m4/hexstrike-ai",
-      "category": "开发框架",
-      "description": "HexStrike AI MCP Agents is an advanced MCP server that lets AI agents (Cl…",
-      "tags": [
-        "0x4m4",
-        "ai",
-        "ai agents"
-      ],
-      "stars": 14498,
-      "growth": 218
+      "stars": 48272,
+      "growth": 253
     },
     {
       "name": "ai-guide",
@@ -153,8 +127,8 @@
         "ai agent",
         "artificial intelligence"
       ],
-      "stars": 22948,
-      "growth": 217
+      "stars": 22969,
+      "growth": 222
     },
     {
       "name": "AI-For-Beginners",
@@ -166,21 +140,21 @@
         "artificial intelligence",
         "cnn"
       ],
-      "stars": 71876,
-      "growth": 215
+      "stars": 71905,
+      "growth": 206
     },
     {
-      "name": "Deep-Live-Cam",
-      "url": "https://github.com/hacksider/Deep-Live-Cam",
-      "category": "生成式媒体",
-      "description": "real time face swap and one-click video deepfake with only a single image",
+      "name": "nautilus_trader",
+      "url": "https://github.com/nautechsystems/nautilus_trader",
+      "category": "AI 工具",
+      "description": "Production-grade Rust-native trading engine with deterministic event-driv…",
       "tags": [
-        "ai",
-        "ai deep fake",
-        "ai face"
+        "algorithmic trading engine",
+        "artificial intelligence",
+        "crypto trading"
       ],
-      "stars": 99571,
-      "growth": 212
+      "stars": 32377,
+      "growth": 206
     },
     {
       "name": "SparkyFitness",
@@ -192,8 +166,21 @@
         "artificial intelligence",
         "fitness"
       ],
-      "stars": 7208,
-      "growth": 208
+      "stars": 7231,
+      "growth": 199
+    },
+    {
+      "name": "hexstrike-ai",
+      "url": "https://github.com/0x4m4/hexstrike-ai",
+      "category": "开发框架",
+      "description": "HexStrike AI MCP Agents is an advanced MCP server that lets AI agents (Cl…",
+      "tags": [
+        "0x4m4",
+        "ai",
+        "ai agents"
+      ],
+      "stars": 14511,
+      "growth": 198
     },
     {
       "name": "repomix",
@@ -205,8 +192,21 @@
         "anthropic",
         "artificial intelligence"
       ],
-      "stars": 29934,
-      "growth": 203
+      "stars": 29952,
+      "growth": 192
+    },
+    {
+      "name": "Deep-Live-Cam",
+      "url": "https://github.com/hacksider/Deep-Live-Cam",
+      "category": "生成式媒体",
+      "description": "real time face swap and one-click video deepfake with only a single image",
+      "tags": [
+        "ai",
+        "ai deep fake",
+        "ai face"
+      ],
+      "stars": 99580,
+      "growth": 189
     },
     {
       "name": "AutoGPT",
@@ -218,8 +218,8 @@
         "agentic workflow",
         "agents"
       ],
-      "stars": 188529,
-      "growth": 173
+      "stars": 188535,
+      "growth": 147
     },
     {
       "name": "ai",
@@ -231,8 +231,8 @@
         "artificial intelligence",
         "gemini"
       ],
-      "stars": 28575,
-      "growth": 136
+      "stars": 28588,
+      "growth": 123
     },
     {
       "name": "machine-learning-for-trading",
@@ -244,47 +244,8 @@
         "artificial intelligence",
         "backtesting"
       ],
-      "stars": 22398,
-      "growth": 107
-    },
-    {
-      "name": "awesome-ai-agents",
-      "url": "https://github.com/e2b-dev/awesome-ai-agents",
-      "category": "开发框架",
-      "description": "A list of AI autonomous agents",
-      "tags": [
-        "agent",
-        "ai",
-        "artificial intelligence"
-      ],
-      "stars": 31337,
-      "growth": 90
-    },
-    {
-      "name": "Vane",
-      "url": "https://github.com/ItzCrazyKns/Vane",
-      "category": "开发框架",
-      "description": "Vane is an AI-powered answering engine.",
-      "tags": [
-        "ai agents",
-        "ai search engine",
-        "answering engine"
-      ],
-      "stars": 38538,
-      "growth": 88
-    },
-    {
-      "name": "500-AI-Machine-learning-Deep-learning-Computer-vision-NLP-Projects-with-code",
-      "url": "https://github.com/ashishpatel26/500-AI-Machine-learning-Deep-learning-Computer-vision-NLP-Projects-with-code",
-      "category": "生成式媒体",
-      "description": "500 AI Machine learning Deep learning Computer vision NLP Projects with c…",
-      "tags": [
-        "artificial intelligence",
-        "artificial intelligence projects",
-        "awesome"
-      ],
-      "stars": 38108,
-      "growth": 85
+      "stars": 22409,
+      "growth": 101
     },
     {
       "name": "semantica",
@@ -296,8 +257,47 @@
         "ai governance",
         "ai infrastructure"
       ],
-      "stars": 15070,
-      "growth": 82
+      "stars": 15083,
+      "growth": 85
+    },
+    {
+      "name": "awesome-ai-agents",
+      "url": "https://github.com/e2b-dev/awesome-ai-agents",
+      "category": "开发框架",
+      "description": "A list of AI autonomous agents",
+      "tags": [
+        "agent",
+        "ai",
+        "artificial intelligence"
+      ],
+      "stars": 31345,
+      "growth": 84
+    },
+    {
+      "name": "Vane",
+      "url": "https://github.com/ItzCrazyKns/Vane",
+      "category": "开发框架",
+      "description": "Vane is an AI-powered answering engine.",
+      "tags": [
+        "ai agents",
+        "ai search engine",
+        "answering engine"
+      ],
+      "stars": 38552,
+      "growth": 83
+    },
+    {
+      "name": "500-AI-Machine-learning-Deep-learning-Computer-vision-NLP-Projects-with-code",
+      "url": "https://github.com/ashishpatel26/500-AI-Machine-learning-Deep-learning-Computer-vision-NLP-Projects-with-code",
+      "category": "生成式媒体",
+      "description": "500 AI Machine learning Deep learning Computer vision NLP Projects with c…",
+      "tags": [
+        "artificial intelligence",
+        "artificial intelligence projects",
+        "awesome"
+      ],
+      "stars": 38110,
+      "growth": 74
     },
     {
       "name": "h4cker",
@@ -309,8 +309,8 @@
         "ai security",
         "artificial intelligence"
       ],
-      "stars": 30628,
-      "growth": 71
+      "stars": 30640,
+      "growth": 72
     }
   ]
 }
