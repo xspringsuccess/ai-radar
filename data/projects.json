@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19",
+  "updatedAt": "2026-12-20",
   "projects": [
     {
       "name": "last30days-skill",
@@ -8,11 +8,11 @@
       "description": "The #1 agentic social search engine. AI agent skill that researches any t…",
       "tags": [
         "agent skills",
-        "artificial intelligence",
-        "automation"
+        "ai agents",
+        "artificial intelligence"
       ],
-      "stars": 85730,
-      "growth": 1999
+      "stars": 85959,
+      "growth": 1939
     },
     {
       "name": "hexstrike-ai",
@@ -24,8 +24,8 @@
         "ai",
         "ai agents"
       ],
-      "stars": 15328,
-      "growth": 930
+      "stars": 15862,
+      "growth": 1425
     },
     {
       "name": "strix",
@@ -37,8 +37,8 @@
         "ai hacking",
         "ai penetration testing"
       ],
-      "stars": 81062,
-      "growth": 925
+      "stars": 81237,
+      "growth": 1018
     },
     {
       "name": "minimind",
@@ -49,8 +49,8 @@
         "artificial intelligence",
         "large language model"
       ],
-      "stars": 77455,
-      "growth": 770
+      "stars": 77550,
+      "growth": 777
     },
     {
       "name": "claude-mem",
@@ -62,8 +62,8 @@
         "ai agents",
         "ai memory"
       ],
-      "stars": 123378,
-      "growth": 702
+      "stars": 123497,
+      "growth": 732
     },
     {
       "name": "TokenEconomizer",
@@ -75,8 +75,8 @@
         "agentic coding",
         "ai coding"
       ],
-      "stars": 9470,
-      "growth": 559
+      "stars": 9506,
+      "growth": 475
     },
     {
       "name": "OpenHands",
@@ -88,8 +88,8 @@
         "artificial intelligence",
         "chatgpt"
       ],
-      "stars": 95855,
-      "growth": 441
+      "stars": 95912,
+      "growth": 444
     },
     {
       "name": "prompts.chat",
@@ -101,8 +101,8 @@
         "artificial intelligence",
         "awesome list"
       ],
-      "stars": 180338,
-      "growth": 439
+      "stars": 180394,
+      "growth": 443
     },
     {
       "name": "SparkyFitness",
@@ -114,8 +114,8 @@
         "artificial intelligence",
         "fitness"
       ],
-      "stars": 7466,
-      "growth": 350
+      "stars": 7495,
+      "growth": 323
     },
     {
       "name": "LLMs-from-scratch",
@@ -127,8 +127,8 @@
         "artificial intelligence",
         "attention mechanism"
       ],
-      "stars": 110183,
-      "growth": 308
+      "stars": 110227,
+      "growth": 305
     },
     {
       "name": "AI-For-Beginners",
@@ -140,8 +140,8 @@
         "artificial intelligence",
         "cnn"
       ],
-      "stars": 72022,
-      "growth": 267
+      "stars": 72063,
+      "growth": 275
     },
     {
       "name": "LibreChat",
@@ -153,47 +153,8 @@
         "ai",
         "ai agents"
       ],
-      "stars": 48369,
-      "growth": 241
-    },
-    {
-      "name": "nautilus_trader",
-      "url": "https://github.com/nautechsystems/nautilus_trader",
-      "category": "AI 工具",
-      "description": "Production-grade Rust-native trading engine with deterministic event-driv…",
-      "tags": [
-        "algorithmic trading engine",
-        "artificial intelligence",
-        "crypto trading"
-      ],
-      "stars": 32438,
-      "growth": 214
-    },
-    {
-      "name": "ai-guide",
-      "url": "https://github.com/liyupi/ai-guide",
-      "category": "开发框架",
-      "description": "程序员鱼皮的 AI 资源大全 + Vibe Coding 零基础教程，分享 OpenClaw 保姆级教程、大模型玩法（DeepSeek / GPT…",
-      "tags": [
-        "ai",
-        "ai agent",
-        "artificial intelligence"
-      ],
-      "stars": 23049,
-      "growth": 206
-    },
-    {
-      "name": "Deep-Live-Cam",
-      "url": "https://github.com/hacksider/Deep-Live-Cam",
-      "category": "生成式媒体",
-      "description": "real time face swap and one-click video deepfake with only a single image",
-      "tags": [
-        "ai",
-        "ai deep fake",
-        "ai face"
-      ],
-      "stars": 99655,
-      "growth": 188
+      "stars": 48394,
+      "growth": 232
     },
     {
       "name": "machine-learning-for-trading",
@@ -205,8 +166,47 @@
         "artificial intelligence",
         "backtesting"
       ],
-      "stars": 22516,
-      "growth": 168
+      "stars": 22566,
+      "growth": 205
+    },
+    {
+      "name": "nautilus_trader",
+      "url": "https://github.com/nautechsystems/nautilus_trader",
+      "category": "AI 工具",
+      "description": "Production-grade Rust-native trading engine with deterministic event-driv…",
+      "tags": [
+        "algorithmic trading engine",
+        "artificial intelligence",
+        "crypto trading"
+      ],
+      "stars": 32475,
+      "growth": 200
+    },
+    {
+      "name": "ai-guide",
+      "url": "https://github.com/liyupi/ai-guide",
+      "category": "开发框架",
+      "description": "程序员鱼皮的 AI 资源大全 + Vibe Coding 零基础教程，分享 OpenClaw 保姆级教程、大模型玩法（DeepSeek / GPT…",
+      "tags": [
+        "ai",
+        "ai agent",
+        "artificial intelligence"
+      ],
+      "stars": 23071,
+      "growth": 197
+    },
+    {
+      "name": "Deep-Live-Cam",
+      "url": "https://github.com/hacksider/Deep-Live-Cam",
+      "category": "生成式媒体",
+      "description": "real time face swap and one-click video deepfake with only a single image",
+      "tags": [
+        "ai",
+        "ai deep fake",
+        "ai face"
+      ],
+      "stars": 99677,
+      "growth": 177
     },
     {
       "name": "repomix",
@@ -218,8 +218,8 @@
         "anthropic",
         "artificial intelligence"
       ],
-      "stars": 30009,
-      "growth": 159
+      "stars": 30022,
+      "growth": 151
     },
     {
       "name": "AutoGPT",
@@ -231,8 +231,8 @@
         "agentic workflow",
         "agents"
       ],
-      "stars": 188610,
-      "growth": 137
+      "stars": 188628,
+      "growth": 138
     },
     {
       "name": "ai",
@@ -244,8 +244,8 @@
         "artificial intelligence",
         "gemini"
       ],
-      "stars": 28642,
-      "growth": 121
+      "stars": 28655,
+      "growth": 119
     },
     {
       "name": "Book-Mathematical-Foundation-of-Reinforcement-Learning",
@@ -257,8 +257,8 @@
         "book",
         "courses"
       ],
-      "stars": 18844,
-      "growth": 112
+      "stars": 18849,
+      "growth": 110
     },
     {
       "name": "cs249r_book",
@@ -270,8 +270,8 @@
         "ai agents",
         "artificial intelligence"
       ],
-      "stars": 30560,
-      "growth": 104
+      "stars": 30571,
+      "growth": 109
     },
     {
       "name": "semantica",
@@ -283,21 +283,8 @@
         "ai governance",
         "ai infrastructure"
       ],
-      "stars": 15122,
-      "growth": 92
-    },
-    {
-      "name": "awesome-ai-agents",
-      "url": "https://github.com/e2b-dev/awesome-ai-agents",
-      "category": "开发框架",
-      "description": "A list of AI autonomous agents",
-      "tags": [
-        "agent",
-        "ai",
-        "artificial intelligence"
-      ],
-      "stars": 31394,
-      "growth": 91
+      "stars": 15132,
+      "growth": 99
     },
     {
       "name": "Vane",
@@ -309,8 +296,21 @@
         "ai search engine",
         "answering engine"
       ],
-      "stars": 38578,
-      "growth": 84
+      "stars": 38598,
+      "growth": 93
+    },
+    {
+      "name": "awesome-ai-agents",
+      "url": "https://github.com/e2b-dev/awesome-ai-agents",
+      "category": "开发框架",
+      "description": "A list of AI autonomous agents",
+      "tags": [
+        "agent",
+        "ai",
+        "artificial intelligence"
+      ],
+      "stars": 31408,
+      "growth": 91
     }
   ]
 }
