@@ -1,19 +1,6 @@
 {
-  "updatedAt": "2026-12-23",
+  "updatedAt": "2026-12-24",
   "projects": [
-    {
-      "name": "last30days-skill",
-      "url": "https://github.com/mvanhorn/last30days-skill",
-      "category": "开发框架",
-      "description": "The #1 agentic social search engine. AI agent skill that researches any t…",
-      "tags": [
-        "agent skills",
-        "ai agents",
-        "artificial intelligence"
-      ],
-      "stars": 86910,
-      "growth": 1970
-    },
     {
       "name": "hexstrike-ai",
       "url": "https://github.com/0x4m4/hexstrike-ai",
@@ -24,8 +11,21 @@
         "ai",
         "ai agents"
       ],
-      "stars": 16473,
-      "growth": 1962
+      "stars": 16602,
+      "growth": 2068
+    },
+    {
+      "name": "last30days-skill",
+      "url": "https://github.com/mvanhorn/last30days-skill",
+      "category": "开发框架",
+      "description": "The #1 agentic social search engine. AI agent skill that researches any t…",
+      "tags": [
+        "agent skills",
+        "ai agents",
+        "artificial intelligence"
+      ],
+      "stars": 87185,
+      "growth": 2006
     },
     {
       "name": "Deep-Live-Cam",
@@ -37,8 +37,8 @@
         "ai deep fake",
         "ai face"
       ],
-      "stars": 100943,
-      "growth": 1363
+      "stars": 101543,
+      "growth": 1935
     },
     {
       "name": "strix",
@@ -50,8 +50,8 @@
         "ai hacking",
         "ai penetration testing"
       ],
-      "stars": 81781,
-      "growth": 1097
+      "stars": 81948,
+      "growth": 1160
     },
     {
       "name": "claude-mem",
@@ -63,33 +63,8 @@
         "ai agents",
         "ai memory"
       ],
-      "stars": 123888,
-      "growth": 809
-    },
-    {
-      "name": "minimind",
-      "url": "https://github.com/jingyaogong/minimind",
-      "category": "AI 工具",
-      "description": "🧠 两小时从 0 训出你的 64M 大模型。Train your own 64M LLM from scratch in 2 hours.",
-      "tags": [
-        "artificial intelligence",
-        "large language model"
-      ],
-      "stars": 77736,
-      "growth": 559
-    },
-    {
-      "name": "OpenHands",
-      "url": "https://github.com/OpenHands/OpenHands",
-      "category": "开发框架",
-      "description": "🙌 OpenHands: AI-Driven Development",
-      "tags": [
-        "agent",
-        "artificial intelligence",
-        "chatgpt"
-      ],
-      "stars": 96160,
-      "growth": 494
+      "stars": 123994,
+      "growth": 823
     },
     {
       "name": "prompts.chat",
@@ -101,8 +76,33 @@
         "artificial intelligence",
         "awesome list"
       ],
-      "stars": 180613,
-      "growth": 476
+      "stars": 180736,
+      "growth": 561
+    },
+    {
+      "name": "minimind",
+      "url": "https://github.com/jingyaogong/minimind",
+      "category": "AI 工具",
+      "description": "🧠 两小时从 0 训出你的 64M 大模型。Train your own 64M LLM from scratch in 2 hours.",
+      "tags": [
+        "artificial intelligence",
+        "large language model"
+      ],
+      "stars": 77778,
+      "growth": 519
+    },
+    {
+      "name": "OpenHands",
+      "url": "https://github.com/OpenHands/OpenHands",
+      "category": "开发框架",
+      "description": "🙌 OpenHands: AI-Driven Development",
+      "tags": [
+        "agent",
+        "artificial intelligence",
+        "chatgpt"
+      ],
+      "stars": 96238,
+      "growth": 507
     },
     {
       "name": "LLMs-from-scratch",
@@ -114,60 +114,8 @@
         "artificial intelligence",
         "attention mechanism"
       ],
-      "stars": 110411,
-      "growth": 365
-    },
-    {
-      "name": "TokenEconomizer",
-      "url": "https://github.com/microsoft/TokenEconomizer",
-      "category": "开发框架",
-      "description": "Experience-Driven Black-Box Cost Control for Coding Agents",
-      "tags": [
-        "agentic ai",
-        "agentic coding",
-        "ai coding"
-      ],
-      "stars": 9642,
-      "growth": 326
-    },
-    {
-      "name": "SparkyFitness",
-      "url": "https://github.com/CodeWithCJ/SparkyFitness",
-      "category": "AI 工具",
-      "description": "SparkyFitness: Built for Families. Powered by AI. Track food, fitness, wa…",
-      "tags": [
-        "ai",
-        "artificial intelligence",
-        "fitness"
-      ],
-      "stars": 7554,
-      "growth": 323
-    },
-    {
-      "name": "AI-For-Beginners",
-      "url": "https://github.com/microsoft/AI-For-Beginners",
-      "category": "生成式媒体",
-      "description": "12 Weeks, 24 Lessons, AI for All!",
-      "tags": [
-        "ai",
-        "artificial intelligence",
-        "cnn"
-      ],
-      "stars": 72162,
-      "growth": 257
-    },
-    {
-      "name": "machine-learning-for-trading",
-      "url": "https://github.com/stefan-jansen/machine-learning-for-trading",
-      "category": "开发框架",
-      "description": "Code for Machine Learning for Trading, 3rd edition — from data sourcing t…",
-      "tags": [
-        "algorithmic trading",
-        "artificial intelligence",
-        "backtesting"
-      ],
-      "stars": 22665,
-      "growth": 256
+      "stars": 110440,
+      "growth": 356
     },
     {
       "name": "nautilus_trader",
@@ -179,8 +127,34 @@
         "artificial intelligence",
         "crypto trading"
       ],
-      "stars": 32616,
-      "growth": 239
+      "stars": 32730,
+      "growth": 341
+    },
+    {
+      "name": "TokenEconomizer",
+      "url": "https://github.com/microsoft/TokenEconomizer",
+      "category": "开发框架",
+      "description": "Experience-Driven Black-Box Cost Control for Coding Agents",
+      "tags": [
+        "agentic ai",
+        "agentic coding",
+        "ai coding"
+      ],
+      "stars": 9673,
+      "growth": 314
+    },
+    {
+      "name": "machine-learning-for-trading",
+      "url": "https://github.com/stefan-jansen/machine-learning-for-trading",
+      "category": "开发框架",
+      "description": "Code for Machine Learning for Trading, 3rd edition — from data sourcing t…",
+      "tags": [
+        "algorithmic trading",
+        "artificial intelligence",
+        "backtesting"
+      ],
+      "stars": 22694,
+      "growth": 277
     },
     {
       "name": "LibreChat",
@@ -192,8 +166,34 @@
         "ai",
         "ai agents"
       ],
-      "stars": 48510,
-      "growth": 238
+      "stars": 48553,
+      "growth": 258
+    },
+    {
+      "name": "SparkyFitness",
+      "url": "https://github.com/CodeWithCJ/SparkyFitness",
+      "category": "AI 工具",
+      "description": "SparkyFitness: Built for Families. Powered by AI. Track food, fitness, wa…",
+      "tags": [
+        "ai",
+        "artificial intelligence",
+        "fitness"
+      ],
+      "stars": 7574,
+      "growth": 234
+    },
+    {
+      "name": "AI-For-Beginners",
+      "url": "https://github.com/microsoft/AI-For-Beginners",
+      "category": "生成式媒体",
+      "description": "12 Weeks, 24 Lessons, AI for All!",
+      "tags": [
+        "ai",
+        "artificial intelligence",
+        "cnn"
+      ],
+      "stars": 72175,
+      "growth": 218
     },
     {
       "name": "ai-guide",
@@ -205,8 +205,8 @@
         "ai agent",
         "artificial intelligence"
       ],
-      "stars": 23153,
-      "growth": 184
+      "stars": 23187,
+      "growth": 197
     },
     {
       "name": "L1B3RT4S",
@@ -218,8 +218,8 @@
         "adversarial attacks",
         "ai"
       ],
-      "stars": 23976,
-      "growth": 148
+      "stars": 24006,
+      "growth": 163
     },
     {
       "name": "AutoGPT",
@@ -231,8 +231,8 @@
         "agentic workflow",
         "agents"
       ],
-      "stars": 188680,
-      "growth": 145
+      "stars": 188703,
+      "growth": 149
     },
     {
       "name": "h4cker",
@@ -244,8 +244,8 @@
         "ai security",
         "artificial intelligence"
       ],
-      "stars": 30776,
-      "growth": 136
+      "stars": 30786,
+      "growth": 142
     },
     {
       "name": "repomix",
@@ -257,8 +257,8 @@
         "anthropic",
         "artificial intelligence"
       ],
-      "stars": 30080,
-      "growth": 128
+      "stars": 30098,
+      "growth": 125
     },
     {
       "name": "ai",
@@ -270,8 +270,8 @@
         "artificial intelligence",
         "gemini"
       ],
-      "stars": 28702,
-      "growth": 114
+      "stars": 28720,
+      "growth": 117
     },
     {
       "name": "awesome-ai-agents",
@@ -283,8 +283,8 @@
         "ai",
         "artificial intelligence"
       ],
-      "stars": 31456,
-      "growth": 111
+      "stars": 31470,
+      "growth": 113
     },
     {
       "name": "InvokeAI",
@@ -296,21 +296,21 @@
         "artificial intelligence",
         "generative art"
       ],
-      "stars": 29469,
-      "growth": 107
+      "stars": 29478,
+      "growth": 109
     },
     {
-      "name": "Book-Mathematical-Foundation-of-Reinforcement-Learning",
-      "url": "https://github.com/MathFoundationRL/Book-Mathematical-Foundation-of-Reinforcement-Learning",
-      "category": "AI 工具",
-      "description": "This is the homepage of a new book entitled \"Mathematical Foundations of …",
+      "name": "Vane",
+      "url": "https://github.com/ItzCrazyKns/Vane",
+      "category": "开发框架",
+      "description": "Vane is an AI-powered answering engine.",
       "tags": [
-        "artificial intelligence",
-        "book",
-        "courses"
+        "ai agents",
+        "ai search engine",
+        "answering engine"
       ],
-      "stars": 18882,
-      "growth": 104
+      "stars": 38664,
+      "growth": 105
     }
   ]
 }
