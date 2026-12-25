@@ -1,32 +1,6 @@
 {
-  "updatedAt": "2026-12-24",
+  "updatedAt": "2026-12-25",
   "projects": [
-    {
-      "name": "hexstrike-ai",
-      "url": "https://github.com/0x4m4/hexstrike-ai",
-      "category": "开发框架",
-      "description": "HexStrike AI MCP Agents is an advanced MCP server that lets AI agents (Cl…",
-      "tags": [
-        "0x4m4",
-        "ai",
-        "ai agents"
-      ],
-      "stars": 16602,
-      "growth": 2068
-    },
-    {
-      "name": "last30days-skill",
-      "url": "https://github.com/mvanhorn/last30days-skill",
-      "category": "开发框架",
-      "description": "The #1 agentic social search engine. AI agent skill that researches any t…",
-      "tags": [
-        "agent skills",
-        "ai agents",
-        "artificial intelligence"
-      ],
-      "stars": 87185,
-      "growth": 2006
-    },
     {
       "name": "Deep-Live-Cam",
       "url": "https://github.com/hacksider/Deep-Live-Cam",
@@ -37,8 +11,34 @@
         "ai deep fake",
         "ai face"
       ],
-      "stars": 101543,
-      "growth": 1935
+      "stars": 102166,
+      "growth": 2530
+    },
+    {
+      "name": "last30days-skill",
+      "url": "https://github.com/mvanhorn/last30days-skill",
+      "category": "开发框架",
+      "description": "The #1 agentic social search engine. AI agent skill that researches any t…",
+      "tags": [
+        "agent skills",
+        "ai agent",
+        "artificial intelligence"
+      ],
+      "stars": 87444,
+      "growth": 1985
+    },
+    {
+      "name": "hexstrike-ai",
+      "url": "https://github.com/0x4m4/hexstrike-ai",
+      "category": "开发框架",
+      "description": "HexStrike AI MCP Agents is an advanced MCP server that lets AI agents (Cl…",
+      "tags": [
+        "0x4m4",
+        "ai",
+        "ai agents"
+      ],
+      "stars": 16766,
+      "growth": 1968
     },
     {
       "name": "strix",
@@ -50,21 +50,8 @@
         "ai hacking",
         "ai penetration testing"
       ],
-      "stars": 81948,
-      "growth": 1160
-    },
-    {
-      "name": "claude-mem",
-      "url": "https://github.com/thedotmack/claude-mem",
-      "category": "开发框架",
-      "description": "Persistent Context Across Sessions for Every Agent – Captures everything …",
-      "tags": [
-        "ai",
-        "ai agents",
-        "ai memory"
-      ],
-      "stars": 123994,
-      "growth": 823
+      "stars": 82098,
+      "growth": 1184
     },
     {
       "name": "prompts.chat",
@@ -76,20 +63,21 @@
         "artificial intelligence",
         "awesome list"
       ],
-      "stars": 180736,
-      "growth": 561
+      "stars": 181365,
+      "growth": 1112
     },
     {
-      "name": "minimind",
-      "url": "https://github.com/jingyaogong/minimind",
-      "category": "AI 工具",
-      "description": "🧠 两小时从 0 训出你的 64M 大模型。Train your own 64M LLM from scratch in 2 hours.",
+      "name": "claude-mem",
+      "url": "https://github.com/thedotmack/claude-mem",
+      "category": "开发框架",
+      "description": "Persistent Context Across Sessions for Every Agent – Captures everything …",
       "tags": [
-        "artificial intelligence",
-        "large language model"
+        "ai",
+        "ai agents",
+        "ai memory"
       ],
-      "stars": 77778,
-      "growth": 519
+      "stars": 124078,
+      "growth": 808
     },
     {
       "name": "OpenHands",
@@ -101,21 +89,20 @@
         "artificial intelligence",
         "chatgpt"
       ],
-      "stars": 96238,
-      "growth": 507
+      "stars": 96320,
+      "growth": 520
     },
     {
-      "name": "LLMs-from-scratch",
-      "url": "https://github.com/rasbt/LLMs-from-scratch",
-      "category": "AI 应用",
-      "description": "Implement a ChatGPT-like LLM in PyTorch from scratch, step by step",
+      "name": "minimind",
+      "url": "https://github.com/jingyaogong/minimind",
+      "category": "AI 工具",
+      "description": "🧠 两小时从 0 训出你的 64M 大模型。Train your own 64M LLM from scratch in 2 hours.",
       "tags": [
-        "ai",
         "artificial intelligence",
-        "attention mechanism"
+        "large language model"
       ],
-      "stars": 110440,
-      "growth": 356
+      "stars": 77831,
+      "growth": 463
     },
     {
       "name": "nautilus_trader",
@@ -127,8 +114,21 @@
         "artificial intelligence",
         "crypto trading"
       ],
-      "stars": 32730,
-      "growth": 341
+      "stars": 32788,
+      "growth": 385
+    },
+    {
+      "name": "LLMs-from-scratch",
+      "url": "https://github.com/rasbt/LLMs-from-scratch",
+      "category": "AI 应用",
+      "description": "Implement a ChatGPT-like LLM in PyTorch from scratch, step by step",
+      "tags": [
+        "ai",
+        "artificial intelligence",
+        "attention mechanism"
+      ],
+      "stars": 110488,
+      "growth": 348
     },
     {
       "name": "TokenEconomizer",
@@ -140,8 +140,8 @@
         "agentic coding",
         "ai coding"
       ],
-      "stars": 9673,
-      "growth": 314
+      "stars": 9694,
+      "growth": 288
     },
     {
       "name": "machine-learning-for-trading",
@@ -153,8 +153,8 @@
         "artificial intelligence",
         "backtesting"
       ],
-      "stars": 22694,
-      "growth": 277
+      "stars": 22717,
+      "growth": 270
     },
     {
       "name": "LibreChat",
@@ -166,21 +166,8 @@
         "ai",
         "ai agents"
       ],
-      "stars": 48553,
-      "growth": 258
-    },
-    {
-      "name": "SparkyFitness",
-      "url": "https://github.com/CodeWithCJ/SparkyFitness",
-      "category": "AI 工具",
-      "description": "SparkyFitness: Built for Families. Powered by AI. Track food, fitness, wa…",
-      "tags": [
-        "ai",
-        "artificial intelligence",
-        "fitness"
-      ],
-      "stars": 7574,
-      "growth": 234
+      "stars": 48587,
+      "growth": 244
     },
     {
       "name": "AI-For-Beginners",
@@ -192,8 +179,8 @@
         "artificial intelligence",
         "cnn"
       ],
-      "stars": 72175,
-      "growth": 218
+      "stars": 72201,
+      "growth": 215
     },
     {
       "name": "ai-guide",
@@ -205,8 +192,8 @@
         "ai agent",
         "artificial intelligence"
       ],
-      "stars": 23187,
-      "growth": 197
+      "stars": 23201,
+      "growth": 186
     },
     {
       "name": "L1B3RT4S",
@@ -218,21 +205,21 @@
         "adversarial attacks",
         "ai"
       ],
-      "stars": 24006,
-      "growth": 163
+      "stars": 24023,
+      "growth": 160
     },
     {
-      "name": "AutoGPT",
-      "url": "https://github.com/Significant-Gravitas/AutoGPT",
-      "category": "开发框架",
-      "description": "AutoGPT gives you a team of AI experts for research, content, sales, and …",
+      "name": "SparkyFitness",
+      "url": "https://github.com/CodeWithCJ/SparkyFitness",
+      "category": "AI 工具",
+      "description": "SparkyFitness: Built for Families. Powered by AI. Track food, fitness, wa…",
       "tags": [
-        "agentic ai",
-        "agentic workflow",
-        "agents"
+        "ai",
+        "artificial intelligence",
+        "fitness"
       ],
-      "stars": 188703,
-      "growth": 149
+      "stars": 7586,
+      "growth": 152
     },
     {
       "name": "h4cker",
@@ -244,8 +231,21 @@
         "ai security",
         "artificial intelligence"
       ],
-      "stars": 30786,
-      "growth": 142
+      "stars": 30795,
+      "growth": 141
+    },
+    {
+      "name": "AutoGPT",
+      "url": "https://github.com/Significant-Gravitas/AutoGPT",
+      "category": "开发框架",
+      "description": "AutoGPT gives you a team of AI experts for research, content, sales, and …",
+      "tags": [
+        "agentic ai",
+        "agentic workflow",
+        "agents"
+      ],
+      "stars": 188719,
+      "growth": 128
     },
     {
       "name": "repomix",
@@ -257,21 +257,8 @@
         "anthropic",
         "artificial intelligence"
       ],
-      "stars": 30098,
-      "growth": 125
-    },
-    {
-      "name": "ai",
-      "url": "https://github.com/vercel/ai",
-      "category": "开发框架",
-      "description": "The AI Toolkit for TypeScript. From the creators of Next.js, the AI SDK i…",
-      "tags": [
-        "anthropic",
-        "artificial intelligence",
-        "gemini"
-      ],
-      "stars": 28720,
-      "growth": 117
+      "stars": 30123,
+      "growth": 127
     },
     {
       "name": "awesome-ai-agents",
@@ -283,8 +270,8 @@
         "ai",
         "artificial intelligence"
       ],
-      "stars": 31470,
-      "growth": 113
+      "stars": 31482,
+      "growth": 104
     },
     {
       "name": "InvokeAI",
@@ -296,8 +283,8 @@
         "artificial intelligence",
         "generative art"
       ],
-      "stars": 29478,
-      "growth": 109
+      "stars": 29481,
+      "growth": 104
     },
     {
       "name": "Vane",
@@ -309,8 +296,21 @@
         "ai search engine",
         "answering engine"
       ],
-      "stars": 38664,
-      "growth": 105
+      "stars": 38674,
+      "growth": 103
+    },
+    {
+      "name": "ai",
+      "url": "https://github.com/vercel/ai",
+      "category": "开发框架",
+      "description": "The AI Toolkit for TypeScript. From the creators of Next.js, the AI SDK i…",
+      "tags": [
+        "anthropic",
+        "artificial intelligence",
+        "gemini"
+      ],
+      "stars": 28726,
+      "growth": 95
     }
   ]
 }
