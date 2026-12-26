@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-25",
+  "updatedAt": "2026-12-26",
   "projects": [
     {
       "name": "Deep-Live-Cam",
@@ -11,8 +11,8 @@
         "ai deep fake",
         "ai face"
       ],
-      "stars": 102166,
-      "growth": 2530
+      "stars": 102320,
+      "growth": 2665
     },
     {
       "name": "last30days-skill",
@@ -24,8 +24,8 @@
         "ai agent",
         "artificial intelligence"
       ],
-      "stars": 87444,
-      "growth": 1985
+      "stars": 87680,
+      "growth": 1950
     },
     {
       "name": "hexstrike-ai",
@@ -37,21 +37,8 @@
         "ai",
         "ai agents"
       ],
-      "stars": 16766,
-      "growth": 1968
-    },
-    {
-      "name": "strix",
-      "url": "https://github.com/usestrix/strix",
-      "category": "开发框架",
-      "description": "Open-source AI penetration testing tool to find and fix your app’s vulner…",
-      "tags": [
-        "agents",
-        "ai hacking",
-        "ai penetration testing"
-      ],
-      "stars": 82098,
-      "growth": 1184
+      "stars": 16899,
+      "growth": 1571
     },
     {
       "name": "prompts.chat",
@@ -63,8 +50,21 @@
         "artificial intelligence",
         "awesome list"
       ],
-      "stars": 181365,
-      "growth": 1112
+      "stars": 181551,
+      "growth": 1213
+    },
+    {
+      "name": "strix",
+      "url": "https://github.com/usestrix/strix",
+      "category": "开发框架",
+      "description": "Open-source AI penetration testing tool to find and fix your app’s vulner…",
+      "tags": [
+        "agents",
+        "ai hacking",
+        "ai penetration testing"
+      ],
+      "stars": 82219,
+      "growth": 1157
     },
     {
       "name": "claude-mem",
@@ -76,8 +76,8 @@
         "ai agents",
         "ai memory"
       ],
-      "stars": 124078,
-      "growth": 808
+      "stars": 124172,
+      "growth": 794
     },
     {
       "name": "OpenHands",
@@ -89,8 +89,8 @@
         "artificial intelligence",
         "chatgpt"
       ],
-      "stars": 96320,
-      "growth": 520
+      "stars": 96394,
+      "growth": 539
     },
     {
       "name": "minimind",
@@ -101,8 +101,8 @@
         "artificial intelligence",
         "large language model"
       ],
-      "stars": 77831,
-      "growth": 463
+      "stars": 77877,
+      "growth": 422
     },
     {
       "name": "nautilus_trader",
@@ -114,8 +114,8 @@
         "artificial intelligence",
         "crypto trading"
       ],
-      "stars": 32788,
-      "growth": 385
+      "stars": 32847,
+      "growth": 409
     },
     {
       "name": "LLMs-from-scratch",
@@ -127,8 +127,8 @@
         "artificial intelligence",
         "attention mechanism"
       ],
-      "stars": 110488,
-      "growth": 348
+      "stars": 110527,
+      "growth": 344
     },
     {
       "name": "TokenEconomizer",
@@ -140,21 +140,8 @@
         "agentic coding",
         "ai coding"
       ],
-      "stars": 9694,
-      "growth": 288
-    },
-    {
-      "name": "machine-learning-for-trading",
-      "url": "https://github.com/stefan-jansen/machine-learning-for-trading",
-      "category": "开发框架",
-      "description": "Code for Machine Learning for Trading, 3rd edition — from data sourcing t…",
-      "tags": [
-        "algorithmic trading",
-        "artificial intelligence",
-        "backtesting"
-      ],
-      "stars": 22717,
-      "growth": 270
+      "stars": 9713,
+      "growth": 243
     },
     {
       "name": "LibreChat",
@@ -166,8 +153,21 @@
         "ai",
         "ai agents"
       ],
-      "stars": 48587,
-      "growth": 244
+      "stars": 48608,
+      "growth": 239
+    },
+    {
+      "name": "machine-learning-for-trading",
+      "url": "https://github.com/stefan-jansen/machine-learning-for-trading",
+      "category": "开发框架",
+      "description": "Code for Machine Learning for Trading, 3rd edition — from data sourcing t…",
+      "tags": [
+        "algorithmic trading",
+        "artificial intelligence",
+        "backtesting"
+      ],
+      "stars": 22727,
+      "growth": 211
     },
     {
       "name": "AI-For-Beginners",
@@ -179,8 +179,8 @@
         "artificial intelligence",
         "cnn"
       ],
-      "stars": 72201,
-      "growth": 215
+      "stars": 72218,
+      "growth": 196
     },
     {
       "name": "ai-guide",
@@ -192,8 +192,8 @@
         "ai agent",
         "artificial intelligence"
       ],
-      "stars": 23201,
-      "growth": 186
+      "stars": 23218,
+      "growth": 169
     },
     {
       "name": "L1B3RT4S",
@@ -205,21 +205,8 @@
         "adversarial attacks",
         "ai"
       ],
-      "stars": 24023,
-      "growth": 160
-    },
-    {
-      "name": "SparkyFitness",
-      "url": "https://github.com/CodeWithCJ/SparkyFitness",
-      "category": "AI 工具",
-      "description": "SparkyFitness: Built for Families. Powered by AI. Track food, fitness, wa…",
-      "tags": [
-        "ai",
-        "artificial intelligence",
-        "fitness"
-      ],
-      "stars": 7586,
-      "growth": 152
+      "stars": 24031,
+      "growth": 162
     },
     {
       "name": "h4cker",
@@ -231,21 +218,21 @@
         "ai security",
         "artificial intelligence"
       ],
-      "stars": 30795,
-      "growth": 141
+      "stars": 30805,
+      "growth": 139
     },
     {
-      "name": "AutoGPT",
-      "url": "https://github.com/Significant-Gravitas/AutoGPT",
-      "category": "开发框架",
-      "description": "AutoGPT gives you a team of AI experts for research, content, sales, and …",
+      "name": "SparkyFitness",
+      "url": "https://github.com/CodeWithCJ/SparkyFitness",
+      "category": "AI 工具",
+      "description": "SparkyFitness: Built for Families. Powered by AI. Track food, fitness, wa…",
       "tags": [
-        "agentic ai",
-        "agentic workflow",
-        "agents"
+        "ai",
+        "artificial intelligence",
+        "fitness"
       ],
-      "stars": 188719,
-      "growth": 128
+      "stars": 7604,
+      "growth": 138
     },
     {
       "name": "repomix",
@@ -257,21 +244,21 @@
         "anthropic",
         "artificial intelligence"
       ],
-      "stars": 30123,
-      "growth": 127
+      "stars": 30141,
+      "growth": 132
     },
     {
-      "name": "awesome-ai-agents",
-      "url": "https://github.com/e2b-dev/awesome-ai-agents",
+      "name": "AutoGPT",
+      "url": "https://github.com/Significant-Gravitas/AutoGPT",
       "category": "开发框架",
-      "description": "A list of AI autonomous agents",
+      "description": "AutoGPT gives you a team of AI experts for research, content, sales, and …",
       "tags": [
-        "agent",
-        "ai",
-        "artificial intelligence"
+        "agentic ai",
+        "agentic workflow",
+        "agents"
       ],
-      "stars": 31482,
-      "growth": 104
+      "stars": 188731,
+      "growth": 121
     },
     {
       "name": "InvokeAI",
@@ -283,8 +270,8 @@
         "artificial intelligence",
         "generative art"
       ],
-      "stars": 29481,
-      "growth": 104
+      "stars": 29485,
+      "growth": 102
     },
     {
       "name": "Vane",
@@ -296,8 +283,21 @@
         "ai search engine",
         "answering engine"
       ],
-      "stars": 38674,
-      "growth": 103
+      "stars": 38676,
+      "growth": 98
+    },
+    {
+      "name": "awesome-ai-agents",
+      "url": "https://github.com/e2b-dev/awesome-ai-agents",
+      "category": "开发框架",
+      "description": "A list of AI autonomous agents",
+      "tags": [
+        "agent",
+        "ai",
+        "artificial intelligence"
+      ],
+      "stars": 31492,
+      "growth": 98
     },
     {
       "name": "ai",
@@ -309,8 +309,8 @@
         "artificial intelligence",
         "gemini"
       ],
-      "stars": 28726,
-      "growth": 95
+      "stars": 28733,
+      "growth": 91
     }
   ]
 }
