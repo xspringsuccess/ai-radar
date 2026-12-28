@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-27",
+  "updatedAt": "2026-12-28",
   "projects": [
     {
       "name": "Deep-Live-Cam",
@@ -11,8 +11,8 @@
         "ai deep fake",
         "ai face"
       ],
-      "stars": 102515,
-      "growth": 2838
+      "stars": 102769,
+      "growth": 2970
     },
     {
       "name": "last30days-skill",
@@ -24,21 +24,8 @@
         "ai agent",
         "artificial intelligence"
       ],
-      "stars": 87915,
-      "growth": 1956
-    },
-    {
-      "name": "prompts.chat",
-      "url": "https://github.com/f/prompts.chat",
-      "category": "AI 应用",
-      "description": "f.k.a. Awesome ChatGPT Prompts. Share, discover, and collect prompts from…",
-      "tags": [
-        "ai",
-        "artificial intelligence",
-        "awesome list"
-      ],
-      "stars": 181639,
-      "growth": 1245
+      "stars": 88233,
+      "growth": 1958
     },
     {
       "name": "strix",
@@ -50,8 +37,21 @@
         "ai hacking",
         "ai penetration testing"
       ],
-      "stars": 82458,
-      "growth": 1221
+      "stars": 82847,
+      "growth": 1444
+    },
+    {
+      "name": "prompts.chat",
+      "url": "https://github.com/f/prompts.chat",
+      "category": "AI 应用",
+      "description": "f.k.a. Awesome ChatGPT Prompts. Share, discover, and collect prompts from…",
+      "tags": [
+        "ai",
+        "artificial intelligence",
+        "awesome list"
+      ],
+      "stars": 181693,
+      "growth": 1239
     },
     {
       "name": "hexstrike-ai",
@@ -63,8 +63,8 @@
         "ai",
         "ai agents"
       ],
-      "stars": 16971,
-      "growth": 1109
+      "stars": 17039,
+      "growth": 848
     },
     {
       "name": "claude-mem",
@@ -76,8 +76,8 @@
         "ai agents",
         "ai memory"
       ],
-      "stars": 124260,
-      "growth": 763
+      "stars": 124370,
+      "growth": 732
     },
     {
       "name": "OpenHands",
@@ -89,8 +89,8 @@
         "artificial intelligence",
         "chatgpt"
       ],
-      "stars": 96453,
-      "growth": 541
+      "stars": 96548,
+      "growth": 571
     },
     {
       "name": "nautilus_trader",
@@ -102,8 +102,8 @@
         "artificial intelligence",
         "crypto trading"
       ],
-      "stars": 32880,
-      "growth": 405
+      "stars": 32918,
+      "growth": 412
     },
     {
       "name": "minimind",
@@ -114,8 +114,8 @@
         "artificial intelligence",
         "large language model"
       ],
-      "stars": 77915,
-      "growth": 365
+      "stars": 77972,
+      "growth": 342
     },
     {
       "name": "LLMs-from-scratch",
@@ -127,8 +127,8 @@
         "artificial intelligence",
         "attention mechanism"
       ],
-      "stars": 110564,
-      "growth": 337
+      "stars": 110626,
+      "growth": 336
     },
     {
       "name": "LibreChat",
@@ -140,8 +140,8 @@
         "ai",
         "ai agents"
       ],
-      "stars": 48639,
-      "growth": 245
+      "stars": 48671,
+      "growth": 246
     },
     {
       "name": "TokenEconomizer",
@@ -153,21 +153,8 @@
         "agentic coding",
         "ai coding"
       ],
-      "stars": 9728,
-      "growth": 222
-    },
-    {
-      "name": "machine-learning-for-trading",
-      "url": "https://github.com/stefan-jansen/machine-learning-for-trading",
-      "category": "开发框架",
-      "description": "Code for Machine Learning for Trading, 3rd edition — from data sourcing t…",
-      "tags": [
-        "algorithmic trading",
-        "artificial intelligence",
-        "backtesting"
-      ],
-      "stars": 22746,
-      "growth": 180
+      "stars": 9750,
+      "growth": 199
     },
     {
       "name": "AI-For-Beginners",
@@ -179,21 +166,21 @@
         "artificial intelligence",
         "cnn"
       ],
-      "stars": 72234,
-      "growth": 171
+      "stars": 72275,
+      "growth": 177
     },
     {
-      "name": "L1B3RT4S",
-      "url": "https://github.com/elder-plinius/L1B3RT4S",
-      "category": "AI 工具",
-      "description": "TOTALLY HARMLESS LIBERATION PROMPTS FOR GOOD LIL AI'S! <NEW_PARADIGM> [DI…",
+      "name": "machine-learning-for-trading",
+      "url": "https://github.com/stefan-jansen/machine-learning-for-trading",
+      "category": "开发框架",
+      "description": "Code for Machine Learning for Trading, 3rd edition — from data sourcing t…",
       "tags": [
-        "1337",
-        "adversarial attacks",
-        "ai"
+        "algorithmic trading",
+        "artificial intelligence",
+        "backtesting"
       ],
-      "stars": 24040,
-      "growth": 163
+      "stars": 22778,
+      "growth": 165
     },
     {
       "name": "ai-guide",
@@ -205,21 +192,21 @@
         "ai agent",
         "artificial intelligence"
       ],
-      "stars": 23233,
+      "stars": 23258,
       "growth": 162
     },
     {
-      "name": "repomix",
-      "url": "https://github.com/yamadashy/repomix",
-      "category": "AI 应用",
-      "description": "📦 Repomix is a powerful tool that packs your entire repository into a si…",
+      "name": "L1B3RT4S",
+      "url": "https://github.com/elder-plinius/L1B3RT4S",
+      "category": "AI 工具",
+      "description": "TOTALLY HARMLESS LIBERATION PROMPTS FOR GOOD LIL AI'S! <NEW_PARADIGM> [DI…",
       "tags": [
-        "ai",
-        "anthropic",
-        "artificial intelligence"
+        "1337",
+        "adversarial attacks",
+        "ai"
       ],
-      "stars": 30162,
-      "growth": 140
+      "stars": 24042,
+      "growth": 145
     },
     {
       "name": "h4cker",
@@ -231,8 +218,21 @@
         "ai security",
         "artificial intelligence"
       ],
-      "stars": 30814,
-      "growth": 139
+      "stars": 30827,
+      "growth": 143
+    },
+    {
+      "name": "repomix",
+      "url": "https://github.com/yamadashy/repomix",
+      "category": "AI 应用",
+      "description": "📦 Repomix is a powerful tool that packs your entire repository into a si…",
+      "tags": [
+        "ai",
+        "anthropic",
+        "artificial intelligence"
+      ],
+      "stars": 30187,
+      "growth": 142
     },
     {
       "name": "AutoGPT",
@@ -244,8 +244,8 @@
         "agentic workflow",
         "agents"
       ],
-      "stars": 188752,
-      "growth": 124
+      "stars": 188790,
+      "growth": 135
     },
     {
       "name": "SparkyFitness",
@@ -257,8 +257,8 @@
         "artificial intelligence",
         "fitness"
       ],
-      "stars": 7614,
-      "growth": 119
+      "stars": 7641,
+      "growth": 123
     },
     {
       "name": "InvokeAI",
@@ -270,21 +270,21 @@
         "artificial intelligence",
         "generative art"
       ],
-      "stars": 29506,
-      "growth": 113
+      "stars": 29518,
+      "growth": 115
     },
     {
-      "name": "awesome-ai-agents",
-      "url": "https://github.com/e2b-dev/awesome-ai-agents",
+      "name": "cs249r_book",
+      "url": "https://github.com/harvard-edge/cs249r_book",
       "category": "开发框架",
-      "description": "A list of AI autonomous agents",
+      "description": "Machine Learning Systems: Foundations, Scaling, Agentic AI, and Physical …",
       "tags": [
-        "agent",
-        "ai",
+        "agentic ai",
+        "ai agents",
         "artificial intelligence"
       ],
-      "stars": 31504,
-      "growth": 96
+      "stars": 30693,
+      "growth": 110
     },
     {
       "name": "Book-Mathematical-Foundation-of-Reinforcement-Learning",
@@ -296,21 +296,21 @@
         "book",
         "courses"
       ],
-      "stars": 18936,
-      "growth": 87
+      "stars": 18953,
+      "growth": 97
     },
     {
-      "name": "ai",
-      "url": "https://github.com/vercel/ai",
+      "name": "awesome-ai-agents",
+      "url": "https://github.com/e2b-dev/awesome-ai-agents",
       "category": "开发框架",
-      "description": "The AI Toolkit for TypeScript. From the creators of Next.js, the AI SDK i…",
+      "description": "A list of AI autonomous agents",
       "tags": [
-        "anthropic",
-        "artificial intelligence",
-        "gemini"
+        "agent",
+        "ai",
+        "artificial intelligence"
       ],
-      "stars": 28741,
-      "growth": 86
+      "stars": 31520,
+      "growth": 96
     }
   ]
 }
