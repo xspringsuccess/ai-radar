@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-29",
+  "updatedAt": "2026-12-30",
   "projects": [
     {
       "name": "Deep-Live-Cam",
@@ -11,8 +11,8 @@
         "ai deep fake",
         "ai face"
       ],
-      "stars": 103069,
-      "growth": 2851
+      "stars": 103358,
+      "growth": 2415
     },
     {
       "name": "last30days-skill",
@@ -24,8 +24,8 @@
         "ai agent",
         "artificial intelligence"
       ],
-      "stars": 88562,
-      "growth": 1970
+      "stars": 88866,
+      "growth": 1956
     },
     {
       "name": "strix",
@@ -37,8 +37,8 @@
         "ai hacking",
         "ai penetration testing"
       ],
-      "stars": 83103,
-      "growth": 1501
+      "stars": 83343,
+      "growth": 1562
     },
     {
       "name": "prompts.chat",
@@ -50,8 +50,8 @@
         "artificial intelligence",
         "awesome list"
       ],
-      "stars": 181757,
-      "growth": 1246
+      "stars": 181823,
+      "growth": 1210
     },
     {
       "name": "hexstrike-ai",
@@ -63,8 +63,8 @@
         "ai",
         "ai agents"
       ],
-      "stars": 17197,
-      "growth": 897
+      "stars": 17368,
+      "growth": 895
     },
     {
       "name": "claude-mem",
@@ -76,8 +76,8 @@
         "ai agents",
         "ai memory"
       ],
-      "stars": 124483,
-      "growth": 708
+      "stars": 124603,
+      "growth": 715
     },
     {
       "name": "OpenHands",
@@ -89,8 +89,8 @@
         "artificial intelligence",
         "chatgpt"
       ],
-      "stars": 96636,
-      "growth": 555
+      "stars": 96695,
+      "growth": 535
     },
     {
       "name": "nautilus_trader",
@@ -102,20 +102,8 @@
         "artificial intelligence",
         "crypto trading"
       ],
-      "stars": 32950,
-      "growth": 413
-    },
-    {
-      "name": "minimind",
-      "url": "https://github.com/jingyaogong/minimind",
-      "category": "AI 工具",
-      "description": "🧠 两小时从 0 训出你的 64M 大模型。Train your own 64M LLM from scratch in 2 hours.",
-      "tags": [
-        "artificial intelligence",
-        "large language model"
-      ],
-      "stars": 78031,
-      "growth": 344
+      "stars": 32984,
+      "growth": 368
     },
     {
       "name": "LLMs-from-scratch",
@@ -127,21 +115,20 @@
         "artificial intelligence",
         "attention mechanism"
       ],
-      "stars": 110697,
-      "growth": 338
+      "stars": 110762,
+      "growth": 351
     },
     {
-      "name": "LibreChat",
-      "url": "https://github.com/LibreChat-AI/LibreChat",
-      "category": "生成式媒体",
-      "description": "The open-source, self-hosted AI platform. Unified access to OpenAI, Claud…",
+      "name": "minimind",
+      "url": "https://github.com/jingyaogong/minimind",
+      "category": "AI 工具",
+      "description": "🧠 两小时从 0 训出你的 64M 大模型。Train your own 64M LLM from scratch in 2 hours.",
       "tags": [
-        "agentic ai",
-        "ai",
-        "ai agents"
+        "artificial intelligence",
+        "large language model"
       ],
-      "stars": 48716,
-      "growth": 265
+      "stars": 78070,
+      "growth": 334
     },
     {
       "name": "cs249r_book",
@@ -153,21 +140,21 @@
         "ai agents",
         "artificial intelligence"
       ],
-      "stars": 30812,
-      "growth": 223
+      "stars": 30840,
+      "growth": 244
     },
     {
-      "name": "TokenEconomizer",
-      "url": "https://github.com/microsoft/TokenEconomizer",
-      "category": "开发框架",
-      "description": "Experience-Driven Black-Box Cost Control for Coding Agents",
+      "name": "LibreChat",
+      "url": "https://github.com/LibreChat-AI/LibreChat",
+      "category": "生成式媒体",
+      "description": "The open-source, self-hosted AI platform. Unified access to OpenAI, Claud…",
       "tags": [
         "agentic ai",
-        "agentic coding",
-        "ai coding"
+        "ai",
+        "ai agents"
       ],
-      "stars": 9775,
-      "growth": 182
+      "stars": 48753,
+      "growth": 243
     },
     {
       "name": "AI-For-Beginners",
@@ -179,34 +166,8 @@
         "artificial intelligence",
         "cnn"
       ],
-      "stars": 72316,
-      "growth": 177
-    },
-    {
-      "name": "ai-guide",
-      "url": "https://github.com/liyupi/ai-guide",
-      "category": "开发框架",
-      "description": "程序员鱼皮的 AI 资源大全 + Vibe Coding 零基础教程，分享 OpenClaw 保姆级教程、大模型玩法（DeepSeek / GPT…",
-      "tags": [
-        "ai",
-        "ai agent",
-        "artificial intelligence"
-      ],
-      "stars": 23281,
-      "growth": 158
-    },
-    {
-      "name": "repomix",
-      "url": "https://github.com/yamadashy/repomix",
-      "category": "AI 应用",
-      "description": "📦 Repomix is a powerful tool that packs your entire repository into a si…",
-      "tags": [
-        "ai",
-        "anthropic",
-        "artificial intelligence"
-      ],
-      "stars": 30204,
-      "growth": 146
+      "stars": 72334,
+      "growth": 172
     },
     {
       "name": "machine-learning-for-trading",
@@ -218,8 +179,34 @@
         "artificial intelligence",
         "backtesting"
       ],
-      "stars": 22794,
-      "growth": 145
+      "stars": 22822,
+      "growth": 157
+    },
+    {
+      "name": "TokenEconomizer",
+      "url": "https://github.com/microsoft/TokenEconomizer",
+      "category": "开发框架",
+      "description": "Experience-Driven Black-Box Cost Control for Coding Agents",
+      "tags": [
+        "agentic ai",
+        "agentic coding",
+        "ai coding"
+      ],
+      "stars": 9791,
+      "growth": 149
+    },
+    {
+      "name": "ai-guide",
+      "url": "https://github.com/liyupi/ai-guide",
+      "category": "开发框架",
+      "description": "程序员鱼皮的 AI 资源大全 + Vibe Coding 零基础教程，分享 OpenClaw 保姆级教程、大模型玩法（DeepSeek / GPT…",
+      "tags": [
+        "ai",
+        "ai agent",
+        "artificial intelligence"
+      ],
+      "stars": 23296,
+      "growth": 143
     },
     {
       "name": "AutoGPT",
@@ -231,8 +218,21 @@
         "agentic workflow",
         "agents"
       ],
-      "stars": 188808,
-      "growth": 140
+      "stars": 188822,
+      "growth": 142
+    },
+    {
+      "name": "repomix",
+      "url": "https://github.com/yamadashy/repomix",
+      "category": "AI 应用",
+      "description": "📦 Repomix is a powerful tool that packs your entire repository into a si…",
+      "tags": [
+        "ai",
+        "anthropic",
+        "artificial intelligence"
+      ],
+      "stars": 30219,
+      "growth": 139
     },
     {
       "name": "SparkyFitness",
@@ -244,34 +244,8 @@
         "artificial intelligence",
         "fitness"
       ],
-      "stars": 7655,
-      "growth": 118
-    },
-    {
-      "name": "Book-Mathematical-Foundation-of-Reinforcement-Learning",
-      "url": "https://github.com/MathFoundationRL/Book-Mathematical-Foundation-of-Reinforcement-Learning",
-      "category": "AI 工具",
-      "description": "This is the homepage of a new book entitled \"Mathematical Foundations of …",
-      "tags": [
-        "artificial intelligence",
-        "book",
-        "courses"
-      ],
-      "stars": 18967,
-      "growth": 105
-    },
-    {
-      "name": "ai",
-      "url": "https://github.com/vercel/ai",
-      "category": "开发框架",
-      "description": "The AI Toolkit for TypeScript. From the creators of Next.js, the AI SDK i…",
-      "tags": [
-        "anthropic",
-        "artificial intelligence",
-        "gemini"
-      ],
-      "stars": 28785,
-      "growth": 101
+      "stars": 7669,
+      "growth": 115
     },
     {
       "name": "ncnn",
@@ -283,34 +257,60 @@
         "arm neon",
         "artificial intelligence"
       ],
-      "stars": 24328,
-      "growth": 101
+      "stars": 24340,
+      "growth": 107
     },
     {
-      "name": "L1B3RT4S",
-      "url": "https://github.com/elder-plinius/L1B3RT4S",
-      "category": "AI 工具",
-      "description": "TOTALLY HARMLESS LIBERATION PROMPTS FOR GOOD LIL AI'S! <NEW_PARADIGM> [DI…",
+      "name": "ai",
+      "url": "https://github.com/vercel/ai",
+      "category": "开发框架",
+      "description": "The AI Toolkit for TypeScript. From the creators of Next.js, the AI SDK i…",
       "tags": [
-        "1337",
-        "adversarial attacks",
-        "ai"
+        "anthropic",
+        "artificial intelligence",
+        "gemini"
       ],
-      "stars": 24054,
-      "growth": 101
+      "stars": 28801,
+      "growth": 99
     },
     {
-      "name": "h4cker",
-      "url": "https://github.com/The-Art-of-Hacking/h4cker",
-      "category": "AI 工具",
-      "description": "This repository is maintained by Omar Santos (@santosomar) and includes t…",
+      "name": "awesome-ai-agents",
+      "url": "https://github.com/e2b-dev/awesome-ai-agents",
+      "category": "开发框架",
+      "description": "A list of AI autonomous agents",
       "tags": [
+        "agent",
         "ai",
-        "ai security",
         "artificial intelligence"
       ],
-      "stars": 30839,
-      "growth": 90
+      "stars": 31545,
+      "growth": 89
+    },
+    {
+      "name": "Book-Mathematical-Foundation-of-Reinforcement-Learning",
+      "url": "https://github.com/MathFoundationRL/Book-Mathematical-Foundation-of-Reinforcement-Learning",
+      "category": "AI 工具",
+      "description": "This is the homepage of a new book entitled \"Mathematical Foundations of …",
+      "tags": [
+        "artificial intelligence",
+        "book",
+        "courses"
+      ],
+      "stars": 18970,
+      "growth": 88
+    },
+    {
+      "name": "dyad",
+      "url": "https://github.com/dyad-sh/dyad",
+      "category": "模型运行",
+      "description": "Local, open-source AI app builder for power users ✨ v0 / Lovable / Replit…",
+      "tags": [
+        "ai app builder",
+        "anthropic",
+        "artificial intelligence"
+      ],
+      "stars": 22750,
+      "growth": 87
     }
   ]
 }
