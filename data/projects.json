@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30",
+  "updatedAt": "2026-12-31",
   "projects": [
     {
       "name": "Deep-Live-Cam",
@@ -11,8 +11,8 @@
         "ai deep fake",
         "ai face"
       ],
-      "stars": 103358,
-      "growth": 2415
+      "stars": 103635,
+      "growth": 2092
     },
     {
       "name": "last30days-skill",
@@ -24,8 +24,8 @@
         "ai agent",
         "artificial intelligence"
       ],
-      "stars": 88866,
-      "growth": 1956
+      "stars": 89083,
+      "growth": 1898
     },
     {
       "name": "strix",
@@ -37,8 +37,8 @@
         "ai hacking",
         "ai penetration testing"
       ],
-      "stars": 83343,
-      "growth": 1562
+      "stars": 83558,
+      "growth": 1610
     },
     {
       "name": "prompts.chat",
@@ -50,8 +50,8 @@
         "artificial intelligence",
         "awesome list"
       ],
-      "stars": 181823,
-      "growth": 1210
+      "stars": 181871,
+      "growth": 1135
     },
     {
       "name": "hexstrike-ai",
@@ -63,8 +63,8 @@
         "ai",
         "ai agents"
       ],
-      "stars": 17368,
-      "growth": 895
+      "stars": 17538,
+      "growth": 936
     },
     {
       "name": "claude-mem",
@@ -76,8 +76,8 @@
         "ai agents",
         "ai memory"
       ],
-      "stars": 124603,
-      "growth": 715
+      "stars": 124714,
+      "growth": 720
     },
     {
       "name": "OpenHands",
@@ -89,21 +89,8 @@
         "artificial intelligence",
         "chatgpt"
       ],
-      "stars": 96695,
-      "growth": 535
-    },
-    {
-      "name": "nautilus_trader",
-      "url": "https://github.com/nautechsystems/nautilus_trader",
-      "category": "AI 工具",
-      "description": "Production-grade Rust-native trading engine with deterministic event-driv…",
-      "tags": [
-        "algorithmic trading engine",
-        "artificial intelligence",
-        "crypto trading"
-      ],
-      "stars": 32984,
-      "growth": 368
+      "stars": 96750,
+      "growth": 512
     },
     {
       "name": "LLMs-from-scratch",
@@ -115,8 +102,8 @@
         "artificial intelligence",
         "attention mechanism"
       ],
-      "stars": 110762,
-      "growth": 351
+      "stars": 110813,
+      "growth": 373
     },
     {
       "name": "minimind",
@@ -127,8 +114,21 @@
         "artificial intelligence",
         "large language model"
       ],
-      "stars": 78070,
-      "growth": 334
+      "stars": 78125,
+      "growth": 347
+    },
+    {
+      "name": "nautilus_trader",
+      "url": "https://github.com/nautechsystems/nautilus_trader",
+      "category": "AI 工具",
+      "description": "Production-grade Rust-native trading engine with deterministic event-driv…",
+      "tags": [
+        "algorithmic trading engine",
+        "artificial intelligence",
+        "crypto trading"
+      ],
+      "stars": 33015,
+      "growth": 285
     },
     {
       "name": "cs249r_book",
@@ -140,8 +140,8 @@
         "ai agents",
         "artificial intelligence"
       ],
-      "stars": 30840,
-      "growth": 244
+      "stars": 30849,
+      "growth": 242
     },
     {
       "name": "LibreChat",
@@ -153,8 +153,8 @@
         "ai",
         "ai agents"
       ],
-      "stars": 48753,
-      "growth": 243
+      "stars": 48785,
+      "growth": 232
     },
     {
       "name": "AI-For-Beginners",
@@ -166,8 +166,8 @@
         "artificial intelligence",
         "cnn"
       ],
-      "stars": 72334,
-      "growth": 172
+      "stars": 72350,
+      "growth": 175
     },
     {
       "name": "machine-learning-for-trading",
@@ -179,47 +179,8 @@
         "artificial intelligence",
         "backtesting"
       ],
-      "stars": 22822,
-      "growth": 157
-    },
-    {
-      "name": "TokenEconomizer",
-      "url": "https://github.com/microsoft/TokenEconomizer",
-      "category": "开发框架",
-      "description": "Experience-Driven Black-Box Cost Control for Coding Agents",
-      "tags": [
-        "agentic ai",
-        "agentic coding",
-        "ai coding"
-      ],
-      "stars": 9791,
-      "growth": 149
-    },
-    {
-      "name": "ai-guide",
-      "url": "https://github.com/liyupi/ai-guide",
-      "category": "开发框架",
-      "description": "程序员鱼皮的 AI 资源大全 + Vibe Coding 零基础教程，分享 OpenClaw 保姆级教程、大模型玩法（DeepSeek / GPT…",
-      "tags": [
-        "ai",
-        "ai agent",
-        "artificial intelligence"
-      ],
-      "stars": 23296,
-      "growth": 143
-    },
-    {
-      "name": "AutoGPT",
-      "url": "https://github.com/Significant-Gravitas/AutoGPT",
-      "category": "开发框架",
-      "description": "AutoGPT gives you a team of AI experts for research, content, sales, and …",
-      "tags": [
-        "agentic ai",
-        "agentic workflow",
-        "agents"
-      ],
-      "stars": 188822,
-      "growth": 142
+      "stars": 22846,
+      "growth": 152
     },
     {
       "name": "repomix",
@@ -231,8 +192,47 @@
         "anthropic",
         "artificial intelligence"
       ],
-      "stars": 30219,
-      "growth": 139
+      "stars": 30235,
+      "growth": 137
+    },
+    {
+      "name": "ai-guide",
+      "url": "https://github.com/liyupi/ai-guide",
+      "category": "开发框架",
+      "description": "程序员鱼皮的 AI 资源大全 + Vibe Coding 零基础教程，分享 OpenClaw 保姆级教程、大模型玩法（DeepSeek / GPT…",
+      "tags": [
+        "ai",
+        "ai agent",
+        "artificial intelligence"
+      ],
+      "stars": 23324,
+      "growth": 137
+    },
+    {
+      "name": "AutoGPT",
+      "url": "https://github.com/Significant-Gravitas/AutoGPT",
+      "category": "开发框架",
+      "description": "AutoGPT gives you a team of AI experts for research, content, sales, and …",
+      "tags": [
+        "agentic ai",
+        "agentic workflow",
+        "agents"
+      ],
+      "stars": 188839,
+      "growth": 136
+    },
+    {
+      "name": "TokenEconomizer",
+      "url": "https://github.com/microsoft/TokenEconomizer",
+      "category": "开发框架",
+      "description": "Experience-Driven Black-Box Cost Control for Coding Agents",
+      "tags": [
+        "agentic ai",
+        "agentic coding",
+        "ai coding"
+      ],
+      "stars": 9805,
+      "growth": 132
     },
     {
       "name": "SparkyFitness",
@@ -244,8 +244,8 @@
         "artificial intelligence",
         "fitness"
       ],
-      "stars": 7669,
-      "growth": 115
+      "stars": 7690,
+      "growth": 116
     },
     {
       "name": "ncnn",
@@ -257,7 +257,7 @@
         "arm neon",
         "artificial intelligence"
       ],
-      "stars": 24340,
+      "stars": 24342,
       "growth": 107
     },
     {
@@ -270,8 +270,8 @@
         "artificial intelligence",
         "gemini"
       ],
-      "stars": 28801,
-      "growth": 99
+      "stars": 28824,
+      "growth": 104
     },
     {
       "name": "awesome-ai-agents",
@@ -283,8 +283,8 @@
         "ai",
         "artificial intelligence"
       ],
-      "stars": 31545,
-      "growth": 89
+      "stars": 31563,
+      "growth": 93
     },
     {
       "name": "Book-Mathematical-Foundation-of-Reinforcement-Learning",
@@ -296,21 +296,21 @@
         "book",
         "courses"
       ],
-      "stars": 18970,
-      "growth": 88
+      "stars": 18979,
+      "growth": 73
     },
     {
-      "name": "dyad",
-      "url": "https://github.com/dyad-sh/dyad",
-      "category": "模型运行",
-      "description": "Local, open-source AI app builder for power users ✨ v0 / Lovable / Replit…",
+      "name": "h4cker",
+      "url": "https://github.com/The-Art-of-Hacking/h4cker",
+      "category": "AI 工具",
+      "description": "This repository is maintained by Omar Santos (@santosomar) and includes t…",
       "tags": [
-        "ai app builder",
-        "anthropic",
+        "ai",
+        "ai security",
         "artificial intelligence"
       ],
-      "stars": 22750,
-      "growth": 87
+      "stars": 30858,
+      "growth": 72
     }
   ]
 }
