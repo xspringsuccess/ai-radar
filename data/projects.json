@@ -1,19 +1,6 @@
 {
-  "updatedAt": "2026-12-31",
+  "updatedAt": "2027-01-01",
   "projects": [
-    {
-      "name": "Deep-Live-Cam",
-      "url": "https://github.com/hacksider/Deep-Live-Cam",
-      "category": "生成式媒体",
-      "description": "real time face swap and one-click video deepfake with only a single image",
-      "tags": [
-        "ai",
-        "ai deep fake",
-        "ai face"
-      ],
-      "stars": 103635,
-      "growth": 2092
-    },
     {
       "name": "last30days-skill",
       "url": "https://github.com/mvanhorn/last30days-skill",
@@ -24,8 +11,8 @@
         "ai agent",
         "artificial intelligence"
       ],
-      "stars": 89083,
-      "growth": 1898
+      "stars": 89229,
+      "growth": 1785
     },
     {
       "name": "strix",
@@ -37,21 +24,21 @@
         "ai hacking",
         "ai penetration testing"
       ],
-      "stars": 83558,
-      "growth": 1610
+      "stars": 83713,
+      "growth": 1615
     },
     {
-      "name": "prompts.chat",
-      "url": "https://github.com/f/prompts.chat",
-      "category": "AI 应用",
-      "description": "f.k.a. Awesome ChatGPT Prompts. Share, discover, and collect prompts from…",
+      "name": "Deep-Live-Cam",
+      "url": "https://github.com/hacksider/Deep-Live-Cam",
+      "category": "生成式媒体",
+      "description": "real time face swap and one-click video deepfake with only a single image",
       "tags": [
         "ai",
-        "artificial intelligence",
-        "awesome list"
+        "ai deep fake",
+        "ai face"
       ],
-      "stars": 181871,
-      "growth": 1135
+      "stars": 103680,
+      "growth": 1514
     },
     {
       "name": "hexstrike-ai",
@@ -63,8 +50,8 @@
         "ai",
         "ai agents"
       ],
-      "stars": 17538,
-      "growth": 936
+      "stars": 17594,
+      "growth": 828
     },
     {
       "name": "claude-mem",
@@ -76,8 +63,21 @@
         "ai agents",
         "ai memory"
       ],
-      "stars": 124714,
-      "growth": 720
+      "stars": 124816,
+      "growth": 738
+    },
+    {
+      "name": "prompts.chat",
+      "url": "https://github.com/f/prompts.chat",
+      "category": "AI 应用",
+      "description": "f.k.a. Awesome ChatGPT Prompts. Share, discover, and collect prompts from…",
+      "tags": [
+        "ai",
+        "artificial intelligence",
+        "awesome list"
+      ],
+      "stars": 181905,
+      "growth": 540
     },
     {
       "name": "OpenHands",
@@ -89,8 +89,8 @@
         "artificial intelligence",
         "chatgpt"
       ],
-      "stars": 96750,
-      "growth": 512
+      "stars": 96805,
+      "growth": 485
     },
     {
       "name": "LLMs-from-scratch",
@@ -102,8 +102,8 @@
         "artificial intelligence",
         "attention mechanism"
       ],
-      "stars": 110813,
-      "growth": 373
+      "stars": 110867,
+      "growth": 379
     },
     {
       "name": "minimind",
@@ -114,21 +114,8 @@
         "artificial intelligence",
         "large language model"
       ],
-      "stars": 78125,
-      "growth": 347
-    },
-    {
-      "name": "nautilus_trader",
-      "url": "https://github.com/nautechsystems/nautilus_trader",
-      "category": "AI 工具",
-      "description": "Production-grade Rust-native trading engine with deterministic event-driv…",
-      "tags": [
-        "algorithmic trading engine",
-        "artificial intelligence",
-        "crypto trading"
-      ],
-      "stars": 33015,
-      "growth": 285
+      "stars": 78164,
+      "growth": 333
     },
     {
       "name": "cs249r_book",
@@ -140,8 +127,21 @@
         "ai agents",
         "artificial intelligence"
       ],
-      "stars": 30849,
-      "growth": 242
+      "stars": 30862,
+      "growth": 250
+    },
+    {
+      "name": "nautilus_trader",
+      "url": "https://github.com/nautechsystems/nautilus_trader",
+      "category": "AI 工具",
+      "description": "Production-grade Rust-native trading engine with deterministic event-driv…",
+      "tags": [
+        "algorithmic trading engine",
+        "artificial intelligence",
+        "crypto trading"
+      ],
+      "stars": 33036,
+      "growth": 248
     },
     {
       "name": "LibreChat",
@@ -153,8 +153,8 @@
         "ai",
         "ai agents"
       ],
-      "stars": 48785,
-      "growth": 232
+      "stars": 48808,
+      "growth": 221
     },
     {
       "name": "AI-For-Beginners",
@@ -166,34 +166,8 @@
         "artificial intelligence",
         "cnn"
       ],
-      "stars": 72350,
+      "stars": 72376,
       "growth": 175
-    },
-    {
-      "name": "machine-learning-for-trading",
-      "url": "https://github.com/stefan-jansen/machine-learning-for-trading",
-      "category": "开发框架",
-      "description": "Code for Machine Learning for Trading, 3rd edition — from data sourcing t…",
-      "tags": [
-        "algorithmic trading",
-        "artificial intelligence",
-        "backtesting"
-      ],
-      "stars": 22846,
-      "growth": 152
-    },
-    {
-      "name": "repomix",
-      "url": "https://github.com/yamadashy/repomix",
-      "category": "AI 应用",
-      "description": "📦 Repomix is a powerful tool that packs your entire repository into a si…",
-      "tags": [
-        "ai",
-        "anthropic",
-        "artificial intelligence"
-      ],
-      "stars": 30235,
-      "growth": 137
     },
     {
       "name": "ai-guide",
@@ -205,8 +179,21 @@
         "ai agent",
         "artificial intelligence"
       ],
-      "stars": 23324,
-      "growth": 137
+      "stars": 23359,
+      "growth": 158
+    },
+    {
+      "name": "machine-learning-for-trading",
+      "url": "https://github.com/stefan-jansen/machine-learning-for-trading",
+      "category": "开发框架",
+      "description": "Code for Machine Learning for Trading, 3rd edition — from data sourcing t…",
+      "tags": [
+        "algorithmic trading",
+        "artificial intelligence",
+        "backtesting"
+      ],
+      "stars": 22862,
+      "growth": 145
     },
     {
       "name": "AutoGPT",
@@ -218,8 +205,21 @@
         "agentic workflow",
         "agents"
       ],
-      "stars": 188839,
-      "growth": 136
+      "stars": 188859,
+      "growth": 140
+    },
+    {
+      "name": "repomix",
+      "url": "https://github.com/yamadashy/repomix",
+      "category": "AI 应用",
+      "description": "📦 Repomix is a powerful tool that packs your entire repository into a si…",
+      "tags": [
+        "ai",
+        "anthropic",
+        "artificial intelligence"
+      ],
+      "stars": 30255,
+      "growth": 132
     },
     {
       "name": "TokenEconomizer",
@@ -231,8 +231,8 @@
         "agentic coding",
         "ai coding"
       ],
-      "stars": 9805,
-      "growth": 132
+      "stars": 9821,
+      "growth": 127
     },
     {
       "name": "SparkyFitness",
@@ -244,21 +244,8 @@
         "artificial intelligence",
         "fitness"
       ],
-      "stars": 7690,
-      "growth": 116
-    },
-    {
-      "name": "ncnn",
-      "url": "https://github.com/Tencent/ncnn",
-      "category": "模型运行",
-      "description": "ncnn is a high-performance neural network inference framework optimized f…",
-      "tags": [
-        "android",
-        "arm neon",
-        "artificial intelligence"
-      ],
-      "stars": 24342,
-      "growth": 107
+      "stars": 7700,
+      "growth": 114
     },
     {
       "name": "ai",
@@ -270,8 +257,21 @@
         "artificial intelligence",
         "gemini"
       ],
-      "stars": 28824,
-      "growth": 104
+      "stars": 28834,
+      "growth": 108
+    },
+    {
+      "name": "ncnn",
+      "url": "https://github.com/Tencent/ncnn",
+      "category": "模型运行",
+      "description": "ncnn is a high-performance neural network inference framework optimized f…",
+      "tags": [
+        "android",
+        "arm neon",
+        "artificial intelligence"
+      ],
+      "stars": 24348,
+      "growth": 108
     },
     {
       "name": "awesome-ai-agents",
@@ -283,21 +283,8 @@
         "ai",
         "artificial intelligence"
       ],
-      "stars": 31563,
-      "growth": 93
-    },
-    {
-      "name": "Book-Mathematical-Foundation-of-Reinforcement-Learning",
-      "url": "https://github.com/MathFoundationRL/Book-Mathematical-Foundation-of-Reinforcement-Learning",
-      "category": "AI 工具",
-      "description": "This is the homepage of a new book entitled \"Mathematical Foundations of …",
-      "tags": [
-        "artificial intelligence",
-        "book",
-        "courses"
-      ],
-      "stars": 18979,
-      "growth": 73
+      "stars": 31578,
+      "growth": 96
     },
     {
       "name": "h4cker",
@@ -309,8 +296,21 @@
         "ai security",
         "artificial intelligence"
       ],
-      "stars": 30858,
+      "stars": 30867,
       "growth": 72
+    },
+    {
+      "name": "Hands-On-Large-Language-Models",
+      "url": "https://github.com/HandsOnLLM/Hands-On-Large-Language-Models",
+      "category": "AI 工具",
+      "description": "Official code repo for the O'Reilly Book - \"Hands-On Large Language Model…",
+      "tags": [
+        "artificial intelligence",
+        "book",
+        "large language models"
+      ],
+      "stars": 30824,
+      "growth": 70
     }
   ]
 }
